@@ -1,0 +1,4030 @@
+{
+  "gene": "MYOT",
+  "total": 503,
+  "variants": [
+    {
+      "variant_id": "4687901",
+      "name": "p.Gln371Ter",
+      "title": "NM_006790.3(MYOT):c.1111C>T (p.Gln371Ter)",
+      "germline_classification": "Likely pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4625658",
+      "name": "p.Pro376Leu",
+      "title": "NM_006790.3(MYOT):c.1127C>T (p.Pro376Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4535996",
+      "name": "p.Thr35Asn",
+      "title": "NM_006790.3(MYOT):c.104C>A (p.Thr35Asn)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4311307",
+      "name": "NM_006790.3(MYOT):c.1191-11T>G",
+      "title": "NM_006790.3(MYOT):c.1191-11T>G",
+      "germline_classification": "",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4311306",
+      "name": "NM_006790.3(MYOT):c.1190+236A>G",
+      "title": "NM_006790.3(MYOT):c.1190+236A>G",
+      "germline_classification": "",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4311305",
+      "name": "NM_006790.3(MYOT):c.683+281T>A",
+      "title": "NM_006790.3(MYOT):c.683+281T>A",
+      "germline_classification": "",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4311304",
+      "name": "p.Arg228Lys",
+      "title": "NM_006790.3(MYOT):c.683G>A (p.Arg228Lys)",
+      "germline_classification": "",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4311303",
+      "name": "p.Gln122His",
+      "title": "NM_006790.3(MYOT):c.366G>T (p.Gln122His)",
+      "germline_classification": "",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4311302",
+      "name": "NM_006790.3(MYOT):c.356+55C>T",
+      "title": "NM_006790.3(MYOT):c.356+55C>T",
+      "germline_classification": "",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4311301",
+      "name": "p.Gln74Ter",
+      "title": "NM_006790.3(MYOT):c.220C>T (p.Gln74Ter)",
+      "germline_classification": "",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4277727",
+      "name": "NM_006790.3(MYOT):c.531+1G>A",
+      "title": "NM_006790.3(MYOT):c.531+1G>A",
+      "germline_classification": "Likely pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4116131",
+      "name": "p.His148Asn",
+      "title": "NM_006790.3(MYOT):c.442C>A (p.His148Asn)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4116130",
+      "name": "p.Val273Met",
+      "title": "NM_006790.3(MYOT):c.817G>A (p.Val273Met)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4116129",
+      "name": "p.Gly18Ala",
+      "title": "NM_006790.3(MYOT):c.53G>C (p.Gly18Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4083792",
+      "name": "p.Lys36Glu",
+      "title": "NM_006790.3(MYOT):c.106A>G (p.Lys36Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4079346",
+      "name": "p.His345Asp",
+      "title": "NM_006790.3(MYOT):c.1033C>G (p.His345Asp)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4079345",
+      "name": "NM_006790.3(MYOT):c.633+2T>C",
+      "title": "NM_006790.3(MYOT):c.633+2T>C",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4079344",
+      "name": "p.Arg187Cys",
+      "title": "NM_006790.3(MYOT):c.559C>T (p.Arg187Cys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "4079343",
+      "name": "p.Gln43=",
+      "title": "NM_006790.3(MYOT):c.129G>A (p.Gln43=)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3916661",
+      "name": "p.Leu58Gln",
+      "title": "NM_006790.3(MYOT):c.173T>A (p.Leu58Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3916660",
+      "name": "p.Leu454Phe",
+      "title": "NM_006790.3(MYOT):c.1362A>C (p.Leu454Phe)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3916659",
+      "name": "p.Ile62Thr",
+      "title": "NM_006790.3(MYOT):c.185T>C (p.Ile62Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3916658",
+      "name": "p.Glu494Asp",
+      "title": "NM_006790.3(MYOT):c.1482A>C (p.Glu494Asp)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3916657",
+      "name": "p.Trp420Cys",
+      "title": "NM_006790.3(MYOT):c.1260G>T (p.Trp420Cys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3897476",
+      "name": "p.Gly126Ser",
+      "title": "NM_006790.3(MYOT):c.376G>A (p.Gly126Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3896926",
+      "name": "NM_006790.3(MYOT):c.1324+1del",
+      "title": "NM_006790.3(MYOT):c.1324+1del",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3877230",
+      "name": "p.Ile40Thr",
+      "title": "NM_006790.3(MYOT):c.119T>C (p.Ile40Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3877229",
+      "name": "p.Met185Ile",
+      "title": "NM_006790.3(MYOT):c.555G>A (p.Met185Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3780880",
+      "name": "NM_006790.3(MYOT):c.-126G>C",
+      "title": "NM_006790.3(MYOT):c.-126G>C",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3780003",
+      "name": "p.Gln475Ter",
+      "title": "NM_006790.3(MYOT):c.1423C>T (p.Gln475Ter)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3768671",
+      "name": "p.Ser13=",
+      "title": "NM_006790.3(MYOT):c.39C>A (p.Ser13=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3764745",
+      "name": "Single allele",
+      "title": "Single allele",
+      "germline_classification": "Likely pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3729496",
+      "name": "p.Thr433=",
+      "title": "NM_006790.3(MYOT):c.1299A>G (p.Thr433=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3729050",
+      "name": "p.Val366=",
+      "title": "NM_006790.3(MYOT):c.1098G>T (p.Val366=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3713248",
+      "name": "NM_006790.3(MYOT):c.633+16C>T",
+      "title": "NM_006790.3(MYOT):c.633+16C>T",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3712836",
+      "name": "p.Ser38Tyr",
+      "title": "NM_006790.3(MYOT):c.113C>A (p.Ser38Tyr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3706962",
+      "name": "NM_006790.3(MYOT):c.356+20C>A",
+      "title": "NM_006790.3(MYOT):c.356+20C>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3701227",
+      "name": "p.Arg485Ser",
+      "title": "NM_006790.3(MYOT):c.1453C>A (p.Arg485Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3699701",
+      "name": "p.Gln475His",
+      "title": "NM_006790.3(MYOT):c.1425A>T (p.Gln475His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3697740",
+      "name": "p.Ser495Gly",
+      "title": "NM_006790.3(MYOT):c.1483A>G (p.Ser495Gly)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3697074",
+      "name": "p.Asn478=",
+      "title": "NM_006790.3(MYOT):c.1434C>T (p.Asn478=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3696545",
+      "name": "p.Ile243=",
+      "title": "NM_006790.3(MYOT):c.729C>T (p.Ile243=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3679893",
+      "name": "p.Asp117Gly",
+      "title": "NM_006790.3(MYOT):c.350A>G (p.Asp117Gly)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3678754",
+      "name": "NM_006790.3(MYOT):c.634-7T>C",
+      "title": "NM_006790.3(MYOT):c.634-7T>C",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3678297",
+      "name": "NM_006790.3(MYOT):c.1325-9C>G",
+      "title": "NM_006790.3(MYOT):c.1325-9C>G",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3673870",
+      "name": "p.Cys47Arg",
+      "title": "NM_006790.3(MYOT):c.139T>C (p.Cys47Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3672082",
+      "name": "p.Leu471Phe",
+      "title": "NM_006790.3(MYOT):c.1413G>C (p.Leu471Phe)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3666038",
+      "name": "p.Lys379=",
+      "title": "NM_006790.3(MYOT):c.1137G>A (p.Lys379=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3665813",
+      "name": "p.Ser123Thr",
+      "title": "NM_006790.3(MYOT):c.367T>A (p.Ser123Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3660478",
+      "name": "p.Asn286His",
+      "title": "NM_006790.3(MYOT):c.856A>C (p.Asn286His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3652000",
+      "name": "p.Gln43Pro",
+      "title": "NM_006790.3(MYOT):c.128A>C (p.Gln43Pro)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3649578",
+      "name": "p.Ala137=",
+      "title": "NM_006790.3(MYOT):c.411A>C (p.Ala137=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3649540",
+      "name": "p.Thr136Ser",
+      "title": "NM_006790.3(MYOT):c.407C>G (p.Thr136Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3646483",
+      "name": "p.Arg234Ser",
+      "title": "NM_006790.3(MYOT):c.702G>C (p.Arg234Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3640966",
+      "name": "p.Ser282=",
+      "title": "NM_006790.3(MYOT):c.846A>G (p.Ser282=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3633285",
+      "name": "NM_006790.3(MYOT):c.1325-2A>G",
+      "title": "NM_006790.3(MYOT):c.1325-2A>G",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3630475",
+      "name": "p.Asp204Tyr",
+      "title": "NM_006790.3(MYOT):c.610G>T (p.Asp204Tyr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3620209",
+      "name": "NM_006790.3(MYOT):c.532-8C>A",
+      "title": "NM_006790.3(MYOT):c.532-8C>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3616965",
+      "name": "p.Ser495Asn",
+      "title": "NM_006790.3(MYOT):c.1484G>A (p.Ser495Asn)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3612959",
+      "name": "p.His76=",
+      "title": "NM_006790.3(MYOT):c.228T>C (p.His76=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3591759",
+      "name": "p.Ser124Leu",
+      "title": "NM_006790.3(MYOT):c.371C>T (p.Ser124Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3401985",
+      "name": "p.Leu408Phe",
+      "title": "NM_006790.3(MYOT):c.1224A>T (p.Leu408Phe)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3401984",
+      "name": "p.Val389Ala",
+      "title": "NM_006790.3(MYOT):c.1166T>C (p.Val389Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3401983",
+      "name": "p.Thr86Ile",
+      "title": "NM_006790.3(MYOT):c.257C>T (p.Thr86Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3401981",
+      "name": "p.Val281Met",
+      "title": "NM_006790.3(MYOT):c.841G>A (p.Val281Met)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3401980",
+      "name": "p.Asn258Asp",
+      "title": "NM_006790.3(MYOT):c.772A>G (p.Asn258Asp)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3390979",
+      "name": "p.Glu49fs",
+      "title": "NM_006790.3(MYOT):c.145_149del (p.Glu49fs)",
+      "germline_classification": "Likely pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3388267",
+      "name": "p.Gly470Asp",
+      "title": "NM_006790.3(MYOT):c.1409G>A (p.Gly470Asp)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3384837",
+      "name": "p.Tyr4Ter",
+      "title": "NM_006790.3(MYOT):c.12C>G (p.Tyr4Ter)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3341482",
+      "name": "p.Ala71Gly",
+      "title": "NM_006790.3(MYOT):c.212C>G (p.Ala71Gly)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3298108",
+      "name": "p.Ala186Thr",
+      "title": "NM_006790.3(MYOT):c.556G>A (p.Ala186Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3298107",
+      "name": "p.Asn445Lys",
+      "title": "NM_006790.3(MYOT):c.1335C>A (p.Asn445Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3298106",
+      "name": "p.Val85Ala",
+      "title": "NM_006790.3(MYOT):c.254T>C (p.Val85Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3246511",
+      "name": "NC_000005.9:g.(?_137206341)_(137523102_?)dup",
+      "title": "NC_000005.9:g.(?_137206341)_(137523102_?)dup",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3246328",
+      "name": "NC_000005.9:g.(?_137221717)_(137223074_?)del",
+      "title": "NC_000005.9:g.(?_137221717)_(137223074_?)del",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3233725",
+      "name": "p.Gly481del",
+      "title": "NM_006790.3(MYOT):c.1442_1444del (p.Gly481del)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3169241",
+      "name": "p.His213Gln",
+      "title": "NM_006790.3(MYOT):c.639C>A (p.His213Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3169209",
+      "name": "p.Leu492Phe",
+      "title": "NM_006790.3(MYOT):c.1474C>T (p.Leu492Phe)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3065290",
+      "name": "p.Gln212Ter",
+      "title": "NM_006790.3(MYOT):c.634C>T (p.Gln212Ter)",
+      "germline_classification": "Likely pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3041684",
+      "name": "p.Trp283Ter",
+      "title": "NM_006790.3(MYOT):c.849G>A (p.Trp283Ter)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "3011844",
+      "name": "p.Glu5Lys",
+      "title": "NM_006790.3(MYOT):c.13G>A (p.Glu5Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2999257",
+      "name": "NM_006790.3(MYOT):c.684-7C>A",
+      "title": "NM_006790.3(MYOT):c.684-7C>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2998468",
+      "name": "p.Asn427=",
+      "title": "NM_006790.3(MYOT):c.1281T>C (p.Asn427=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2994371",
+      "name": "p.Thr48Arg",
+      "title": "NM_006790.3(MYOT):c.143C>G (p.Thr48Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2991665",
+      "name": "p.Pro93=",
+      "title": "NM_006790.3(MYOT):c.279A>G (p.Pro93=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2991380",
+      "name": "p.Leu172=",
+      "title": "NM_006790.3(MYOT):c.516T>C (p.Leu172=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2981072",
+      "name": "p.Leu464Phe",
+      "title": "NM_006790.3(MYOT):c.1392A>T (p.Leu464Phe)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2975121",
+      "name": "p.Gln475Pro",
+      "title": "NM_006790.3(MYOT):c.1424A>C (p.Gln475Pro)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2963618",
+      "name": "p.Asp401Gly",
+      "title": "NM_006790.3(MYOT):c.1202A>G (p.Asp401Gly)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2955045",
+      "name": "NM_006790.3(MYOT):c.531+16A>G",
+      "title": "NM_006790.3(MYOT):c.531+16A>G",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2919686",
+      "name": "p.Ser231=",
+      "title": "NM_006790.3(MYOT):c.693A>C (p.Ser231=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2918818",
+      "name": "p.Tyr4=",
+      "title": "NM_006790.3(MYOT):c.12C>T (p.Tyr4=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2917341",
+      "name": "NM_006790.3(MYOT):c.357-17_357-14del",
+      "title": "NM_006790.3(MYOT):c.357-17_357-14del",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2915037",
+      "name": "p.Pro143Ser",
+      "title": "NM_006790.3(MYOT):c.427C>T (p.Pro143Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2914572",
+      "name": "p.Leu21Met",
+      "title": "NM_006790.3(MYOT):c.61T>A (p.Leu21Met)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2913234",
+      "name": "p.Tyr493=",
+      "title": "NM_006790.3(MYOT):c.1479T>C (p.Tyr493=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2912381",
+      "name": "p.Pro376Ala",
+      "title": "NM_006790.3(MYOT):c.1126C>G (p.Pro376Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2911835",
+      "name": "p.Phe381Ser",
+      "title": "NM_006790.3(MYOT):c.1142T>C (p.Phe381Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2904515",
+      "name": "p.Ser66=",
+      "title": "NM_006790.3(MYOT):c.198C>A (p.Ser66=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2901606",
+      "name": "p.Leu165=",
+      "title": "NM_006790.3(MYOT):c.495G>C (p.Leu165=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2898275",
+      "name": "p.Phe69=",
+      "title": "NM_006790.3(MYOT):c.207C>T (p.Phe69=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2892188",
+      "name": "NM_006790.3(MYOT):c.816+12G>C",
+      "title": "NM_006790.3(MYOT):c.816+12G>C",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2891816",
+      "name": "p.Ser59Asn",
+      "title": "NM_006790.3(MYOT):c.176G>A (p.Ser59Asn)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2888415",
+      "name": "p.Glu362Asp",
+      "title": "NM_006790.3(MYOT):c.1086G>C (p.Glu362Asp)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2872869",
+      "name": "p.Phe247Cys",
+      "title": "NM_006790.3(MYOT):c.740T>G (p.Phe247Cys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2869487",
+      "name": "p.Thr63=",
+      "title": "NM_006790.3(MYOT):c.189C>G (p.Thr63=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2867614",
+      "name": "p.Ala218Val",
+      "title": "NM_006790.3(MYOT):c.653C>T (p.Ala218Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2853567",
+      "name": "p.Tyr463_Leu464insTer",
+      "title": "NM_006790.3(MYOT):c.1391_1398del (p.Tyr463_Leu464insTer)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2846760",
+      "name": "NM_006790.3(MYOT):c.1324+9T>A",
+      "title": "NM_006790.3(MYOT):c.1324+9T>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2846471",
+      "name": "p.Thr403Ile",
+      "title": "NM_006790.3(MYOT):c.1208C>T (p.Thr403Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2845125",
+      "name": "p.Glu245=",
+      "title": "NM_006790.3(MYOT):c.735G>A (p.Glu245=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2834586",
+      "name": "p.Val300=",
+      "title": "NM_006790.3(MYOT):c.900G>A (p.Val300=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2829237",
+      "name": "p.Leu466Phe",
+      "title": "NM_006790.3(MYOT):c.1396C>T (p.Leu466Phe)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2807400",
+      "name": "p.Ile309=",
+      "title": "NM_006790.3(MYOT):c.927C>A (p.Ile309=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2801249",
+      "name": "p.Ser229Gly",
+      "title": "NM_006790.3(MYOT):c.685A>G (p.Ser229Gly)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2797504",
+      "name": "p.Thr63Ile",
+      "title": "NM_006790.3(MYOT):c.188C>T (p.Thr63Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2784360",
+      "name": "p.Gln226Leu",
+      "title": "NM_006790.3(MYOT):c.677A>T (p.Gln226Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2782972",
+      "name": "p.Arg457=",
+      "title": "NM_006790.3(MYOT):c.1369C>A (p.Arg457=)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2779087",
+      "name": "p.Leu189=",
+      "title": "NM_006790.3(MYOT):c.565T>C (p.Leu189=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2769628",
+      "name": "NM_006790.3(MYOT):c.1191-19T>G",
+      "title": "NM_006790.3(MYOT):c.1191-19T>G",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2763120",
+      "name": "p.Pro376Thr",
+      "title": "NM_006790.3(MYOT):c.1126C>A (p.Pro376Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2751092",
+      "name": "p.Arg188fs",
+      "title": "NM_006790.3(MYOT):c.562del (p.Arg188fs)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2747787",
+      "name": "p.Ile158Thr",
+      "title": "NM_006790.3(MYOT):c.473T>C (p.Ile158Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2747711",
+      "name": "NM_006790.3(MYOT):c.817-14G>A",
+      "title": "NM_006790.3(MYOT):c.817-14G>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2745351",
+      "name": "p.Ser373=",
+      "title": "NM_006790.3(MYOT):c.1119G>A (p.Ser373=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2734790",
+      "name": "p.Ile11Thr",
+      "title": "NM_006790.3(MYOT):c.32T>C (p.Ile11Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2732916",
+      "name": "p.Leu285=",
+      "title": "NM_006790.3(MYOT):c.855A>C (p.Leu285=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2732133",
+      "name": "p.Arg6Gly",
+      "title": "NM_006790.3(MYOT):c.16C>G (p.Arg6Gly)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2728892",
+      "name": "p.Cys167Tyr",
+      "title": "NM_006790.3(MYOT):c.500G>A (p.Cys167Tyr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2728798",
+      "name": "p.Met259Arg",
+      "title": "NM_006790.3(MYOT):c.776T>G (p.Met259Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2706735",
+      "name": "NM_006790.3(MYOT):c.684-16C>A",
+      "title": "NM_006790.3(MYOT):c.684-16C>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2694867",
+      "name": "p.Thr436Lys",
+      "title": "NM_006790.3(MYOT):c.1307C>A (p.Thr436Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2694184",
+      "name": "p.Pro377Thr",
+      "title": "NM_006790.3(MYOT):c.1129C>A (p.Pro377Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2693284",
+      "name": "p.Gln475=",
+      "title": "NM_006790.3(MYOT):c.1425A>G (p.Gln475=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2631086",
+      "name": "p.Lys469Arg",
+      "title": "NM_006790.3(MYOT):c.1406A>G (p.Lys469Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2627978",
+      "name": "p.Ser56Leu",
+      "title": "NM_006790.3(MYOT):c.167C>T (p.Ser56Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2605216",
+      "name": "p.Gln135Pro",
+      "title": "NM_006790.3(MYOT):c.404A>C (p.Gln135Pro)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2547130",
+      "name": "p.Ala196Thr",
+      "title": "NM_006790.3(MYOT):c.586G>A (p.Ala196Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2498054",
+      "name": "p.Arg455Trp",
+      "title": "NM_006790.3(MYOT):c.1363C>T (p.Arg455Trp)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2497844",
+      "name": "p.Pro458Thr",
+      "title": "NM_006790.3(MYOT):c.1372C>A (p.Pro458Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2483962",
+      "name": "p.Lys140Met",
+      "title": "NM_006790.3(MYOT):c.419A>T (p.Lys140Met)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2445938",
+      "name": "p.Gln446fs",
+      "title": "NM_006790.3(MYOT):c.1336del (p.Gln446fs)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433995",
+      "name": "p.Arg188Lys",
+      "title": "NM_006790.3(MYOT):c.563G>A (p.Arg188Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433994",
+      "name": "p.Gln75His",
+      "title": "NM_006790.3(MYOT):c.225G>C (p.Gln75His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433993",
+      "name": "p.Met259Val",
+      "title": "NM_006790.3(MYOT):c.775A>G (p.Met259Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433992",
+      "name": "p.Ala94Thr",
+      "title": "NM_006790.3(MYOT):c.280G>A (p.Ala94Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433989",
+      "name": "p.Ala131Val",
+      "title": "NM_006790.3(MYOT):c.392C>T (p.Ala131Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433988",
+      "name": "p.Glu362Lys",
+      "title": "NM_006790.3(MYOT):c.1084G>A (p.Glu362Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433987",
+      "name": "p.Ala137Thr",
+      "title": "NM_006790.3(MYOT):c.409G>A (p.Ala137Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433986",
+      "name": "p.Ala186Ser",
+      "title": "NM_006790.3(MYOT):c.556G>T (p.Ala186Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433985",
+      "name": "p.Thr57fs",
+      "title": "NM_006790.3(MYOT):c.170del (p.Thr57fs)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433983",
+      "name": "p.Asp412His",
+      "title": "NM_006790.3(MYOT):c.1234G>C (p.Asp412His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2433982",
+      "name": "p.Thr170Pro",
+      "title": "NM_006790.3(MYOT):c.508A>C (p.Thr170Pro)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2427648",
+      "name": "NC_000005.9:g.(?_136957787)_(138861289_?)del",
+      "title": "NC_000005.9:g.(?_136957787)_(138861289_?)del",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2425421",
+      "name": "NC_000005.9:g.(?_136957787)_(140078137_?)dup",
+      "title": "NC_000005.9:g.(?_136957787)_(140078137_?)dup",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2420968",
+      "name": "NM_006790.3(MYOT):c.1325-1G>A",
+      "title": "NM_006790.3(MYOT):c.1325-1G>A",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2339269",
+      "name": "p.Tyr181His",
+      "title": "NM_006790.3(MYOT):c.541T>C (p.Tyr181His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2323828",
+      "name": "p.Pro26Ser",
+      "title": "NM_006790.3(MYOT):c.76C>T (p.Pro26Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2300633",
+      "name": "p.Phe460Leu",
+      "title": "NM_006790.3(MYOT):c.1378T>C (p.Phe460Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2262106",
+      "name": "p.Glu311Gln",
+      "title": "NM_006790.3(MYOT):c.931G>C (p.Glu311Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2246814",
+      "name": "p.Glu162Lys",
+      "title": "NM_006790.3(MYOT):c.484G>A (p.Glu162Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2201644",
+      "name": "p.Arg485His",
+      "title": "NM_006790.3(MYOT):c.1454G>A (p.Arg485His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2199001",
+      "name": "p.Val456Ile",
+      "title": "NM_006790.3(MYOT):c.1366G>A (p.Val456Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2198603",
+      "name": "p.Arg328Lys",
+      "title": "NM_006790.3(MYOT):c.983G>A (p.Arg328Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2189795",
+      "name": "p.Arg347=",
+      "title": "NM_006790.3(MYOT):c.1041A>G (p.Arg347=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2167725",
+      "name": "p.Ser373Leu",
+      "title": "NM_006790.3(MYOT):c.1118C>T (p.Ser373Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2156349",
+      "name": "p.Thr289Arg",
+      "title": "NM_006790.3(MYOT):c.866C>G (p.Thr289Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2153910",
+      "name": "p.Ile40Val",
+      "title": "NM_006790.3(MYOT):c.118A>G (p.Ile40Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2152659",
+      "name": "p.Thr432Ser",
+      "title": "NM_006790.3(MYOT):c.1294A>T (p.Thr432Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2150491",
+      "name": "p.Gln122Ter",
+      "title": "NM_006790.3(MYOT):c.364C>T (p.Gln122Ter)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2141282",
+      "name": "p.Gln371His",
+      "title": "NM_006790.3(MYOT):c.1113G>C (p.Gln371His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2139441",
+      "name": "NM_006790.3(MYOT):c.683+8A>T",
+      "title": "NM_006790.3(MYOT):c.683+8A>T",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2128688",
+      "name": "p.Pro223Ser",
+      "title": "NM_006790.3(MYOT):c.667C>T (p.Pro223Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2127450",
+      "name": "p.Val237Met",
+      "title": "NM_006790.3(MYOT):c.709G>A (p.Val237Met)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2126734",
+      "name": "p.Glu480del",
+      "title": "NM_006790.3(MYOT):c.1439_1441del (p.Glu480del)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2124319",
+      "name": "p.Val473fs",
+      "title": "NM_006790.3(MYOT):c.1417dup (p.Val473fs)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2115146",
+      "name": "p.Leu295Trp",
+      "title": "NM_006790.3(MYOT):c.884T>G (p.Leu295Trp)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2113405",
+      "name": "p.Asn392Ser",
+      "title": "NM_006790.3(MYOT):c.1175A>G (p.Asn392Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2103106",
+      "name": "p.Gly18Val",
+      "title": "NM_006790.3(MYOT):c.53G>T (p.Gly18Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2102639",
+      "name": "p.Asp106Glu",
+      "title": "NM_006790.3(MYOT):c.318T>A (p.Asp106Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2100162",
+      "name": "p.Val336Leu",
+      "title": "NM_006790.3(MYOT):c.1006G>C (p.Val336Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2100161",
+      "name": "p.Val324=",
+      "title": "NM_006790.3(MYOT):c.972T>A (p.Val324=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2094657",
+      "name": "p.Cys17Ser",
+      "title": "NM_006790.3(MYOT):c.49T>A (p.Cys17Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2092959",
+      "name": "p.Phe52=",
+      "title": "NM_006790.3(MYOT):c.156T>C (p.Phe52=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2092060",
+      "name": "NM_006790.3(MYOT):c.1190+18A>G",
+      "title": "NM_006790.3(MYOT):c.1190+18A>G",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2088399",
+      "name": "p.Leu157=",
+      "title": "NM_006790.3(MYOT):c.469T>C (p.Leu157=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2085360",
+      "name": "p.Val389=",
+      "title": "NM_006790.3(MYOT):c.1167A>G (p.Val389=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2082671",
+      "name": "p.Arg230=",
+      "title": "NM_006790.3(MYOT):c.690A>G (p.Arg230=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2070817",
+      "name": "NC_000005.10:g.137881974_137881979del",
+      "title": "NC_000005.10:g.137881974_137881979del",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2066281",
+      "name": "p.Val312Ala",
+      "title": "NM_006790.3(MYOT):c.935T>C (p.Val312Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2059499",
+      "name": "p.Arg6Cys",
+      "title": "NM_006790.3(MYOT):c.16C>T (p.Arg6Cys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2052678",
+      "name": "NM_006790.3(MYOT):c.684-11T>C",
+      "title": "NM_006790.3(MYOT):c.684-11T>C",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2041943",
+      "name": "p.Gly175Val",
+      "title": "NM_006790.3(MYOT):c.524G>T (p.Gly175Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2041646",
+      "name": "p.Thr441=",
+      "title": "NM_006790.3(MYOT):c.1323G>A (p.Thr441=)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2040423",
+      "name": "p.Arg178Cys",
+      "title": "NM_006790.3(MYOT):c.532C>T (p.Arg178Cys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2039553",
+      "name": "NM_006790.3(MYOT):c.816+16A>G",
+      "title": "NM_006790.3(MYOT):c.816+16A>G",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "2012662",
+      "name": "p.Ser205Thr",
+      "title": "NM_006790.3(MYOT):c.614G>C (p.Ser205Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1999064",
+      "name": "p.Lys411Gln",
+      "title": "NM_006790.3(MYOT):c.1231A>C (p.Lys411Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1990655",
+      "name": "NM_006790.3(MYOT):c.684-3T>C",
+      "title": "NM_006790.3(MYOT):c.684-3T>C",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1988956",
+      "name": "p.Arg45His",
+      "title": "NM_006790.3(MYOT):c.134G>A (p.Arg45His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1988223",
+      "name": "p.Asn238=",
+      "title": "NM_006790.3(MYOT):c.714T>C (p.Asn238=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1983651",
+      "name": "p.Thr441Met",
+      "title": "NM_006790.3(MYOT):c.1322C>T (p.Thr441Met)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1978157",
+      "name": "p.Val440Ile",
+      "title": "NM_006790.3(MYOT):c.1318G>A (p.Val440Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1974941",
+      "name": "p.Asn80Ser",
+      "title": "NM_006790.3(MYOT):c.239A>G (p.Asn80Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1972763",
+      "name": "NM_006790.3(MYOT):c.1024+5G>A",
+      "title": "NM_006790.3(MYOT):c.1024+5G>A",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1956546",
+      "name": "p.Ser231Pro",
+      "title": "NM_006790.3(MYOT):c.691T>C (p.Ser231Pro)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1954382",
+      "name": "p.Arg443Gly",
+      "title": "NM_006790.3(MYOT):c.1327C>G (p.Arg443Gly)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1941101",
+      "name": "p.Gln46Arg",
+      "title": "NM_006790.3(MYOT):c.137A>G (p.Gln46Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1941018",
+      "name": "NM_006790.3(MYOT):c.357-19T>C",
+      "title": "NM_006790.3(MYOT):c.357-19T>C",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1912409",
+      "name": "p.Arg443His",
+      "title": "NM_006790.3(MYOT):c.1328G>A (p.Arg443His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1904307",
+      "name": "p.Gln390Ter",
+      "title": "NM_006790.3(MYOT):c.1168C>T (p.Gln390Ter)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1901817",
+      "name": "p.Arg178Leu",
+      "title": "NM_006790.3(MYOT):c.533G>T (p.Arg178Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1806909",
+      "name": "p.Asp241Tyr",
+      "title": "NM_006790.3(MYOT):c.721G>T (p.Asp241Tyr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1720359",
+      "name": "p.Lys272Thr",
+      "title": "NM_006790.3(MYOT):c.815A>C (p.Lys272Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1719739",
+      "name": "p.Ala242Val",
+      "title": "NM_006790.3(MYOT):c.725C>T (p.Ala242Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1715301",
+      "name": "p.Arg485Leu",
+      "title": "NM_006790.3(MYOT):c.1454G>T (p.Arg485Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1712798",
+      "name": "p.Ser56del",
+      "title": "NM_006790.3(MYOT):c.162CTC[1] (p.Ser56del)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1675992",
+      "name": "p.Ser292Ter",
+      "title": "NM_006790.3(MYOT):c.875C>G (p.Ser292Ter)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1674276",
+      "name": "p.Gly206=",
+      "title": "NM_006790.3(MYOT):c.618T>C (p.Gly206=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1671575",
+      "name": "NM_006790.3(MYOT):c.1191-7A>C",
+      "title": "NM_006790.3(MYOT):c.1191-7A>C",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1670802",
+      "name": "p.Asn174=",
+      "title": "NM_006790.3(MYOT):c.522T>C (p.Asn174=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1658019",
+      "name": "p.Pro16=",
+      "title": "NM_006790.3(MYOT):c.48A>C (p.Pro16=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1639878",
+      "name": "NM_006790.3(MYOT):c.816+17A>G",
+      "title": "NM_006790.3(MYOT):c.816+17A>G",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1636671",
+      "name": "p.His173=",
+      "title": "NM_006790.3(MYOT):c.519T>C (p.His173=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1620918",
+      "name": "p.Asp106=",
+      "title": "NM_006790.3(MYOT):c.318T>C (p.Asp106=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1619728",
+      "name": "NM_006790.3(MYOT):c.1025-19T>A",
+      "title": "NM_006790.3(MYOT):c.1025-19T>A",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1619324",
+      "name": "NM_006790.3(MYOT):c.1324+12T>A",
+      "title": "NM_006790.3(MYOT):c.1324+12T>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1615369",
+      "name": "p.Ser153=",
+      "title": "NM_006790.3(MYOT):c.459A>G (p.Ser153=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1608781",
+      "name": "p.Arg265=",
+      "title": "NM_006790.3(MYOT):c.793A>C (p.Arg265=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1607459",
+      "name": "NM_006790.3(MYOT):c.684-16C>T",
+      "title": "NM_006790.3(MYOT):c.684-16C>T",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1603182",
+      "name": "NM_006790.3(MYOT):c.357-15T>A",
+      "title": "NM_006790.3(MYOT):c.357-15T>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1584358",
+      "name": "p.Gln83=",
+      "title": "NM_006790.3(MYOT):c.249A>G (p.Gln83=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1581983",
+      "name": "NM_006790.3(MYOT):c.1324+18C>T",
+      "title": "NM_006790.3(MYOT):c.1324+18C>T",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1581710",
+      "name": "p.Tyr248=",
+      "title": "NM_006790.3(MYOT):c.744C>T (p.Tyr248=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1581499",
+      "name": "p.Gly363=",
+      "title": "NM_006790.3(MYOT):c.1089A>C (p.Gly363=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1577394",
+      "name": "p.Ser301=",
+      "title": "NM_006790.3(MYOT):c.903T>C (p.Ser301=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1549059",
+      "name": "NM_006790.3(MYOT):c.532-12A>T",
+      "title": "NM_006790.3(MYOT):c.532-12A>T",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1546317",
+      "name": "NM_006790.3(MYOT):c.683+9T>A",
+      "title": "NM_006790.3(MYOT):c.683+9T>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1535554",
+      "name": "NM_006790.3(MYOT):c.1324+11C>G",
+      "title": "NM_006790.3(MYOT):c.1324+11C>G",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1533707",
+      "name": "p.His217=",
+      "title": "NM_006790.3(MYOT):c.651T>C (p.His217=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1527198",
+      "name": "GRCh37/hg19 5q31.1-31.2(chr5:132031902-137623639)",
+      "title": "GRCh37/hg19 5q31.1-31.2(chr5:132031902-137623639)",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1522683",
+      "name": "p.Asp401Tyr",
+      "title": "NM_006790.3(MYOT):c.1201G>T (p.Asp401Tyr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1518300",
+      "name": "NM_006790.3(MYOT):c.683+1G>C",
+      "title": "NM_006790.3(MYOT):c.683+1G>C",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1498343",
+      "name": "p.Ser397=",
+      "title": "NM_006790.3(MYOT):c.1191C>T (p.Ser397=)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1468116",
+      "name": "p.Ala418Val",
+      "title": "NM_006790.3(MYOT):c.1253C>T (p.Ala418Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1464480",
+      "name": "p.Pro378Ala",
+      "title": "NM_006790.3(MYOT):c.1132C>G (p.Pro378Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1462429",
+      "name": "p.Gln254His",
+      "title": "NM_006790.3(MYOT):c.762A>C (p.Gln254His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1446623",
+      "name": "p.Glu494Ala",
+      "title": "NM_006790.3(MYOT):c.1481A>C (p.Glu494Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1433344",
+      "name": "NC_000005.9:g.(?_137216485)_(137221922_?)del",
+      "title": "NC_000005.9:g.(?_137216485)_(137221922_?)del",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1426111",
+      "name": "p.Arg443Cys",
+      "title": "NM_006790.3(MYOT):c.1327C>T (p.Arg443Cys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1405159",
+      "name": "p.Leu464Ser",
+      "title": "NM_006790.3(MYOT):c.1391T>C (p.Leu464Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1402692",
+      "name": "p.Arg328Gly",
+      "title": "NM_006790.3(MYOT):c.982A>G (p.Arg328Gly)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1397935",
+      "name": "p.Gln177Glu",
+      "title": "NM_006790.3(MYOT):c.529C>G (p.Gln177Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1391952",
+      "name": "p.Arg45Leu",
+      "title": "NM_006790.3(MYOT):c.134G>T (p.Arg45Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1391939",
+      "name": "p.Cys17Tyr",
+      "title": "NM_006790.3(MYOT):c.50G>A (p.Cys17Tyr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1389760",
+      "name": "p.Gly319Ala",
+      "title": "NM_006790.3(MYOT):c.956G>C (p.Gly319Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1382936",
+      "name": "p.Lys184Asn",
+      "title": "NM_006790.3(MYOT):c.552G>C (p.Lys184Asn)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1382353",
+      "name": "p.Gly470Ala",
+      "title": "NM_006790.3(MYOT):c.1409G>C (p.Gly470Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1379723",
+      "name": "p.Val198Ala",
+      "title": "NM_006790.3(MYOT):c.593T>C (p.Val198Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1367376",
+      "name": "p.Ile142Val",
+      "title": "NM_006790.3(MYOT):c.424A>G (p.Ile142Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1357386",
+      "name": "p.Tyr493Cys",
+      "title": "NM_006790.3(MYOT):c.1478A>G (p.Tyr493Cys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1346145",
+      "name": "p.Ala320Val",
+      "title": "NM_006790.3(MYOT):c.959C>T (p.Ala320Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1298201",
+      "name": "NM_006790.3(MYOT):c.684-26T>C",
+      "title": "NM_006790.3(MYOT):c.684-26T>C",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1298051",
+      "name": "NM_006790.3(MYOT):c.532-129dup",
+      "title": "NM_006790.3(MYOT):c.532-129dup",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1295552",
+      "name": "NM_006790.3(MYOT):c.-211-152AC[16]",
+      "title": "NM_006790.3(MYOT):c.-211-152AC[16]",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1268891",
+      "name": "NM_006790.3(MYOT):c.-211-152AC[22]",
+      "title": "NM_006790.3(MYOT):c.-211-152AC[22]",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1266810",
+      "name": "NM_006790.3(MYOT):c.-211-152AC[23]",
+      "title": "NM_006790.3(MYOT):c.-211-152AC[23]",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1264202",
+      "name": "NM_006790.3(MYOT):c.356+228C>T",
+      "title": "NM_006790.3(MYOT):c.356+228C>T",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1261559",
+      "name": "NM_006790.3(MYOT):c.-211-152AC[20]",
+      "title": "NM_006790.3(MYOT):c.-211-152AC[20]",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1259097",
+      "name": "NM_006790.3(MYOT):c.-211-297del",
+      "title": "NM_006790.3(MYOT):c.-211-297del",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1250998",
+      "name": "NM_006790.3(MYOT):c.532-129del",
+      "title": "NM_006790.3(MYOT):c.532-129del",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1248942",
+      "name": "NM_006790.3(MYOT):c.-211-300A>G",
+      "title": "NM_006790.3(MYOT):c.-211-300A>G",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1234458",
+      "name": "NM_006790.3(MYOT):c.532-153C>A",
+      "title": "NM_006790.3(MYOT):c.532-153C>A",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1225913",
+      "name": "NM_006790.3(MYOT):c.-211-152AC[21]",
+      "title": "NM_006790.3(MYOT):c.-211-152AC[21]",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1225570",
+      "name": "NM_006790.3(MYOT):c.1191-183A>C",
+      "title": "NM_006790.3(MYOT):c.1191-183A>C",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1223067",
+      "name": "NM_006790.3(MYOT):c.357-283C>T",
+      "title": "NM_006790.3(MYOT):c.357-283C>T",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1217920",
+      "name": "NM_006790.3(MYOT):c.634-89G>A",
+      "title": "NM_006790.3(MYOT):c.634-89G>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1212515",
+      "name": "NM_006790.3(MYOT):c.-211-152AC[24]",
+      "title": "NM_006790.3(MYOT):c.-211-152AC[24]",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1206793",
+      "name": "NM_006790.3(MYOT):c.634-150T>C",
+      "title": "NM_006790.3(MYOT):c.634-150T>C",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1205411",
+      "name": "NM_006790.3(MYOT):c.1191-272C>G",
+      "title": "NM_006790.3(MYOT):c.1191-272C>G",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1197073",
+      "name": "NM_006790.3(MYOT):c.531+301G>T",
+      "title": "NM_006790.3(MYOT):c.531+301G>T",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1196566",
+      "name": "NM_006790.3(MYOT):c.-211-297dup",
+      "title": "NM_006790.3(MYOT):c.-211-297dup",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1196213",
+      "name": "NM_006790.3(MYOT):c.684-183G>A",
+      "title": "NM_006790.3(MYOT):c.684-183G>A",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1192045",
+      "name": "NM_006790.3(MYOT):c.1191-273_1191-272insG",
+      "title": "NM_006790.3(MYOT):c.1191-273_1191-272insG",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1178361",
+      "name": "NM_006790.3(MYOT):c.-211-174T>A",
+      "title": "NM_006790.3(MYOT):c.-211-174T>A",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1163258",
+      "name": "p.Ile100Val",
+      "title": "NM_006790.3(MYOT):c.298A>G (p.Ile100Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1161955",
+      "name": "p.Asp317=",
+      "title": "NM_006790.3(MYOT):c.951T>C (p.Asp317=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1156992",
+      "name": "p.Pro376=",
+      "title": "NM_006790.3(MYOT):c.1128T>C (p.Pro376=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1152775",
+      "name": "p.Asn214=",
+      "title": "NM_006790.3(MYOT):c.642C>T (p.Asn214=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1144788",
+      "name": "p.Lys140=",
+      "title": "NM_006790.3(MYOT):c.420G>A (p.Lys140=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1103980",
+      "name": "NM_006790.3(MYOT):c.532-5T>C",
+      "title": "NM_006790.3(MYOT):c.532-5T>C",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1085198",
+      "name": "p.Leu398=",
+      "title": "NM_006790.3(MYOT):c.1194A>G (p.Leu398=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1083095",
+      "name": "p.Leu220=",
+      "title": "NM_006790.3(MYOT):c.660G>C (p.Leu220=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1079821",
+      "name": "p.Val340=",
+      "title": "NM_006790.3(MYOT):c.1020C>T (p.Val340=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1078920",
+      "name": "p.Ala315Thr",
+      "title": "NM_006790.3(MYOT):c.943G>A (p.Ala315Thr)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1078343",
+      "name": "p.Asp412=",
+      "title": "NM_006790.3(MYOT):c.1236T>C (p.Asp412=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1057253",
+      "name": "p.Gln46Leu",
+      "title": "NM_006790.3(MYOT):c.137A>T (p.Gln46Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1056349",
+      "name": "p.Arg51Gly",
+      "title": "NM_006790.3(MYOT):c.151A>G (p.Arg51Gly)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1056080",
+      "name": "p.Ile150Thr",
+      "title": "NM_006790.3(MYOT):c.449T>C (p.Ile150Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1053848",
+      "name": "p.Asp339Asn",
+      "title": "NM_006790.3(MYOT):c.1015G>A (p.Asp339Asn)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1047869",
+      "name": "GRCh37/hg19 5q31.2(chr5:136409875-137739167)",
+      "title": "GRCh37/hg19 5q31.2(chr5:136409875-137739167)",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1046160",
+      "name": "p.Pro146Ser",
+      "title": "NM_006790.3(MYOT):c.436C>T (p.Pro146Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1044378",
+      "name": "p.Gly481Glu",
+      "title": "NM_006790.3(MYOT):c.1442G>A (p.Gly481Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1038438",
+      "name": "p.Arg251His",
+      "title": "NM_006790.3(MYOT):c.752G>A (p.Arg251His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1037437",
+      "name": "p.Arg251Cys",
+      "title": "NM_006790.3(MYOT):c.751C>T (p.Arg251Cys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1030156",
+      "name": "p.Leu466Arg",
+      "title": "NM_006790.3(MYOT):c.1397T>G (p.Leu466Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1026703",
+      "name": "p.Arg84Ser",
+      "title": "NM_006790.3(MYOT):c.252G>C (p.Arg84Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1025934",
+      "name": "p.Pro23Thr",
+      "title": "NM_006790.3(MYOT):c.67C>A (p.Pro23Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1025125",
+      "name": "p.Leu171Phe",
+      "title": "NM_006790.3(MYOT):c.511C>T (p.Leu171Phe)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1023197",
+      "name": "p.Asp203Glu",
+      "title": "NM_006790.3(MYOT):c.609T>A (p.Asp203Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1021569",
+      "name": "p.Val431Met",
+      "title": "NM_006790.3(MYOT):c.1291G>A (p.Val431Met)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1020719",
+      "name": "p.Asn214Lys",
+      "title": "NM_006790.3(MYOT):c.642C>A (p.Asn214Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1020265",
+      "name": "NC_000005.9:g.(?_136633338)_(140998481_?)dup",
+      "title": "NC_000005.9:g.(?_136633338)_(140998481_?)dup",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1018279",
+      "name": "p.Arg219Ter",
+      "title": "NM_006790.3(MYOT):c.655C>T (p.Arg219Ter)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1016403",
+      "name": "p.Leu486Ser",
+      "title": "NM_006790.3(MYOT):c.1457T>C (p.Leu486Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1013270",
+      "name": "p.Tyr463=",
+      "title": "NM_006790.3(MYOT):c.1389T>C (p.Tyr463=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1005712",
+      "name": "p.Asp317Glu",
+      "title": "NM_006790.3(MYOT):c.951T>G (p.Asp317Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "1001863",
+      "name": "p.Ile129Val",
+      "title": "NM_006790.3(MYOT):c.385A>G (p.Ile129Val)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "995619",
+      "name": "p.Asn414=",
+      "title": "NM_006790.3(MYOT):c.1242C>T (p.Asn414=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "970619",
+      "name": "p.Lys164Gln",
+      "title": "NM_006790.3(MYOT):c.490A>C (p.Lys164Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "961301",
+      "name": "p.Arg187His",
+      "title": "NM_006790.3(MYOT):c.560G>A (p.Arg187His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "960021",
+      "name": "p.Gly175Glu",
+      "title": "NM_006790.3(MYOT):c.524G>A (p.Gly175Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "955677",
+      "name": "p.Thr422=",
+      "title": "NM_006790.3(MYOT):c.1266T>A (p.Thr422=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "953464",
+      "name": "p.Glu362Gln",
+      "title": "NM_006790.3(MYOT):c.1084G>C (p.Glu362Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "950692",
+      "name": "p.Arg457Gln",
+      "title": "NM_006790.3(MYOT):c.1370G>A (p.Arg457Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "950553",
+      "name": "p.Gly78Ser",
+      "title": "NM_006790.3(MYOT):c.232G>A (p.Gly78Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "943798",
+      "name": "p.Val227fs",
+      "title": "NM_006790.3(MYOT):c.680_683del (p.Val227fs)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "928482",
+      "name": "p.Gly319Glu",
+      "title": "NM_006790.3(MYOT):c.956G>A (p.Gly319Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "907373",
+      "name": "NM_006790.3(MYOT):c.*372G>A",
+      "title": "NM_006790.3(MYOT):c.*372G>A",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "907372",
+      "name": "NM_006790.3(MYOT):c.*311A>T",
+      "title": "NM_006790.3(MYOT):c.*311A>T",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "906368",
+      "name": "NM_006790.3(MYOT):c.*188A>C",
+      "title": "NM_006790.3(MYOT):c.*188A>C",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "906367",
+      "name": "NM_006790.3(MYOT):c.*50T>G",
+      "title": "NM_006790.3(MYOT):c.*50T>G",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "906366",
+      "name": "p.Leu486=",
+      "title": "NM_006790.3(MYOT):c.1458G>A (p.Leu486=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "906250",
+      "name": "p.Met64Lys",
+      "title": "NM_006790.3(MYOT):c.191T>A (p.Met64Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "906249",
+      "name": "p.Thr48Ile",
+      "title": "NM_006790.3(MYOT):c.143C>T (p.Thr48Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "904036",
+      "name": "NM_006790.3(MYOT):c.*404G>A",
+      "title": "NM_006790.3(MYOT):c.*404G>A",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "903902",
+      "name": "NM_006790.3(MYOT):c.356+13T>G",
+      "title": "NM_006790.3(MYOT):c.356+13T>G",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "903901",
+      "name": "p.Met116Ile",
+      "title": "NM_006790.3(MYOT):c.348G>A (p.Met116Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "903840",
+      "name": "NM_006790.3(MYOT):c.-286C>G",
+      "title": "NM_006790.3(MYOT):c.-286C>G",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "871837",
+      "name": "p.Lys184Gln",
+      "title": "NM_006790.3(MYOT):c.550A>C (p.Lys184Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "859200",
+      "name": "NM_006790.3(MYOT):c.1025-3T>C",
+      "title": "NM_006790.3(MYOT):c.1025-3T>C",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "858164",
+      "name": "p.Gly491Arg",
+      "title": "NM_006790.3(MYOT):c.1471G>A (p.Gly491Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "853618",
+      "name": "p.Arg234Lys",
+      "title": "NM_006790.3(MYOT):c.701G>A (p.Arg234Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "852985",
+      "name": "p.Glu49Asp",
+      "title": "NM_006790.3(MYOT):c.147G>C (p.Glu49Asp)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "847336",
+      "name": "p.Val473Ala",
+      "title": "NM_006790.3(MYOT):c.1418T>C (p.Val473Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "842635",
+      "name": "p.Arg395Gln",
+      "title": "NM_006790.3(MYOT):c.1184G>A (p.Arg395Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "842280",
+      "name": "p.Ala322=",
+      "title": "NM_006790.3(MYOT):c.966A>G (p.Ala322=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "839777",
+      "name": "p.Ser229Asn",
+      "title": "NM_006790.3(MYOT):c.686G>A (p.Ser229Asn)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "809804",
+      "name": "p.Gly287Arg",
+      "title": "NM_006790.3(MYOT):c.859G>A (p.Gly287Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "809803",
+      "name": "p.Val281=",
+      "title": "NM_006790.3(MYOT):c.843G>A (p.Val281=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "809802",
+      "name": "p.Asp270=",
+      "title": "NM_006790.3(MYOT):c.810C>T (p.Asp270=)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "799793",
+      "name": "NM_006790.3(MYOT):c.1025-5T>C",
+      "title": "NM_006790.3(MYOT):c.1025-5T>C",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "798220",
+      "name": "p.Pro449fs",
+      "title": "NM_006790.3(MYOT):c.1346del (p.Pro449fs)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "779772",
+      "name": "NM_006790.3(MYOT):c.1325-4T>A",
+      "title": "NM_006790.3(MYOT):c.1325-4T>A",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "771669",
+      "name": "p.His296=",
+      "title": "NM_006790.3(MYOT):c.888C>T (p.His296=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "764229",
+      "name": "p.Tyr181=",
+      "title": "NM_006790.3(MYOT):c.543T>C (p.Tyr181=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "762608",
+      "name": "NM_006790.3(MYOT):c.684-7C>T",
+      "title": "NM_006790.3(MYOT):c.684-7C>T",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "761955",
+      "name": "p.Pro146=",
+      "title": "NM_006790.3(MYOT):c.438T>C (p.Pro146=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "760086",
+      "name": "p.Gln484=",
+      "title": "NM_006790.3(MYOT):c.1452G>A (p.Gln484=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "716346",
+      "name": "p.Leu308=",
+      "title": "NM_006790.3(MYOT):c.924C>A (p.Leu308=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "707187",
+      "name": "p.Gln127=",
+      "title": "NM_006790.3(MYOT):c.381A>G (p.Gln127=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "705173",
+      "name": "p.Ala218=",
+      "title": "NM_006790.3(MYOT):c.654G>A (p.Ala218=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "689568",
+      "name": "p.Pro349Leu",
+      "title": "NM_006790.3(MYOT):c.1046C>T (p.Pro349Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "670460",
+      "name": "NM_006790.3(MYOT):c.532-173G>A",
+      "title": "NM_006790.3(MYOT):c.532-173G>A",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "667621",
+      "name": "NM_006790.3(MYOT):c.357-250T>G",
+      "title": "NM_006790.3(MYOT):c.357-250T>G",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "664775",
+      "name": "p.His61Pro",
+      "title": "NM_006790.3(MYOT):c.182A>C (p.His61Pro)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "662891",
+      "name": "p.His217Arg",
+      "title": "NM_006790.3(MYOT):c.650A>G (p.His217Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "657756",
+      "name": "p.Tyr399His",
+      "title": "NM_006790.3(MYOT):c.1195T>C (p.Tyr399His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "657689",
+      "name": "p.Thr28Ile",
+      "title": "NM_006790.3(MYOT):c.83C>T (p.Thr28Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "657688",
+      "name": "p.Ser29Phe",
+      "title": "NM_006790.3(MYOT):c.86C>T (p.Ser29Phe)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "657395",
+      "name": "p.Glu387Lys",
+      "title": "NM_006790.3(MYOT):c.1159G>A (p.Glu387Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "655808",
+      "name": "p.Ala131Glu",
+      "title": "NM_006790.3(MYOT):c.392C>A (p.Ala131Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "650010",
+      "name": "p.Leu380Pro",
+      "title": "NM_006790.3(MYOT):c.1139T>C (p.Leu380Pro)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "641132",
+      "name": "p.Asp262His",
+      "title": "NM_006790.3(MYOT):c.784G>C (p.Asp262His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "635930",
+      "name": "Single allele",
+      "title": "Single allele",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "598678",
+      "name": "p.Glu155Ala",
+      "title": "NM_006790.3(MYOT):c.464A>C (p.Glu155Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "598482",
+      "name": "p.Val198=",
+      "title": "NM_006790.3(MYOT):c.594G>A (p.Val198=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "598419",
+      "name": "p.Thr403Ser",
+      "title": "NM_006790.3(MYOT):c.1208C>G (p.Thr403Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "598417",
+      "name": "p.Val290=",
+      "title": "NM_006790.3(MYOT):c.870T>A (p.Val290=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "598376",
+      "name": "p.Ser210Leu",
+      "title": "NM_006790.3(MYOT):c.629C>T (p.Ser210Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "596642",
+      "name": "p.Ile261Thr",
+      "title": "NM_006790.3(MYOT):c.782T>C (p.Ile261Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "596617",
+      "name": "p.Val85=",
+      "title": "NM_006790.3(MYOT):c.255T>C (p.Val85=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "596221",
+      "name": "p.Pro23Ser",
+      "title": "NM_006790.3(MYOT):c.67C>T (p.Pro23Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "595401",
+      "name": "p.Pro376Ser",
+      "title": "NM_006790.3(MYOT):c.1126C>T (p.Pro376Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "594257",
+      "name": "p.Asp270His",
+      "title": "NM_006790.3(MYOT):c.808G>C (p.Asp270His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "583005",
+      "name": "p.Arg455Gln",
+      "title": "NM_006790.3(MYOT):c.1364G>A (p.Arg455Gln)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "580989",
+      "name": "p.Met1Leu",
+      "title": "NM_006790.3(MYOT):c.1A>T (p.Met1Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "580973",
+      "name": "p.Arg455Pro",
+      "title": "NM_006790.3(MYOT):c.1364G>C (p.Arg455Pro)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "571511",
+      "name": "p.Glu49Gln",
+      "title": "NM_006790.3(MYOT):c.145G>C (p.Glu49Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "567277",
+      "name": "p.Ala218Glu",
+      "title": "NM_006790.3(MYOT):c.653C>A (p.Ala218Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "533015",
+      "name": "p.Thr333=",
+      "title": "NM_006790.3(MYOT):c.999C>A (p.Thr333=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "533014",
+      "name": "p.Ala425=",
+      "title": "NM_006790.3(MYOT):c.1275A>T (p.Ala425=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "533013",
+      "name": "NM_006790.3(MYOT):c.816+5G>T",
+      "title": "NM_006790.3(MYOT):c.816+5G>T",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "533012",
+      "name": "p.Tyr120Cys",
+      "title": "NM_006790.3(MYOT):c.359A>G (p.Tyr120Cys)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "533011",
+      "name": "p.Val313Ile",
+      "title": "NM_006790.3(MYOT):c.937G>A (p.Val313Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "533010",
+      "name": "p.Pro133Leu",
+      "title": "NM_006790.3(MYOT):c.398C>T (p.Pro133Leu)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "521779",
+      "name": "p.Thr333Ile",
+      "title": "NM_006790.3(MYOT):c.998C>T (p.Thr333Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "502411",
+      "name": "NM_006790.3(MYOT):c.1324+8A>G",
+      "title": "NM_006790.3(MYOT):c.1324+8A>G",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "502240",
+      "name": "p.Cys434Arg",
+      "title": "NM_006790.3(MYOT):c.1300T>C (p.Cys434Arg)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "501733",
+      "name": "p.Asn138=",
+      "title": "NM_006790.3(MYOT):c.414T>C (p.Asn138=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "500743",
+      "name": "p.Asp439=",
+      "title": "NM_006790.3(MYOT):c.1317C>T (p.Asp439=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "499699",
+      "name": "p.Thr86Lys",
+      "title": "NM_006790.3(MYOT):c.257C>A (p.Thr86Lys)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "498622",
+      "name": "p.Val227Ile",
+      "title": "NM_006790.3(MYOT):c.679G>A (p.Val227Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "498210",
+      "name": "NM_006790.3(MYOT):c.683+10T>A",
+      "title": "NM_006790.3(MYOT):c.683+10T>A",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "498052",
+      "name": "p.Lys462=",
+      "title": "NM_006790.3(MYOT):c.1386A>G (p.Lys462=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464376",
+      "name": "p.Ser33Ile",
+      "title": "NM_006790.3(MYOT):c.98G>T (p.Ser33Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464375",
+      "name": "NM_006790.3(MYOT):c.683+8del",
+      "title": "NM_006790.3(MYOT):c.683+8del",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464374",
+      "name": "p.Cys17Arg",
+      "title": "NM_006790.3(MYOT):c.49T>C (p.Cys17Arg)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464373",
+      "name": "p.Leu157=",
+      "title": "NM_006790.3(MYOT):c.471G>A (p.Leu157=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464372",
+      "name": "p.Ala131Ser",
+      "title": "NM_006790.3(MYOT):c.391G>T (p.Ala131Ser)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464371",
+      "name": "p.Ile129Met",
+      "title": "NM_006790.3(MYOT):c.387A>G (p.Ile129Met)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464370",
+      "name": "p.Ala125fs",
+      "title": "NM_006790.3(MYOT):c.372del (p.Ala125fs)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464369",
+      "name": "p.Gln74Lys",
+      "title": "NM_006790.3(MYOT):c.220C>A (p.Gln74Lys)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464368",
+      "name": "p.Ter499Tyr",
+      "title": "NM_006790.3(MYOT):c.1497A>T (p.Ter499Tyr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464367",
+      "name": "p.Gly468=",
+      "title": "NM_006790.3(MYOT):c.1404G>C (p.Gly468=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "464366",
+      "name": "p.Pro449Ala",
+      "title": "NM_006790.3(MYOT):c.1345C>G (p.Pro449Ala)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "457359",
+      "name": "NC_000005.9:g.(?_86400000)_(154000000_?)del",
+      "title": "NC_000005.9:g.(?_86400000)_(154000000_?)del",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "442431",
+      "name": "GRCh37/hg19 5p15.1-q35.2(chr5:17628741-176575720)x1",
+      "title": "GRCh37/hg19 5p15.1-q35.2(chr5:17628741-176575720)x1",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "441920",
+      "name": "GRCh37/hg19 5p15.33-q35.3(chr5:113577-180719789)",
+      "title": "GRCh37/hg19 5p15.33-q35.3(chr5:113577-180719789)",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "441919",
+      "name": "GRCh37/hg19 5p15.33-q35.3(chr5:113577-180719789)x3",
+      "title": "GRCh37/hg19 5p15.33-q35.3(chr5:113577-180719789)x3",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "432877",
+      "name": "p.Ile253Thr",
+      "title": "NM_006790.3(MYOT):c.758T>C (p.Ile253Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "425542",
+      "name": "GRCh37/hg19 5q15-35.3(chr5:94844077-178830410)x3",
+      "title": "GRCh37/hg19 5q15-35.3(chr5:94844077-178830410)x3",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "394550",
+      "name": "GRCh37/hg19 5q21.3-35.3(chr5:106716357-180687338)x3",
+      "title": "GRCh37/hg19 5q21.3-35.3(chr5:106716357-180687338)x3",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "389224",
+      "name": "p.Asn286=",
+      "title": "NM_006790.3(MYOT):c.858T>C (p.Asn286=)",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "387672",
+      "name": "p.Asn445=",
+      "title": "NM_006790.3(MYOT):c.1335C>T (p.Asn445=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "384164",
+      "name": "NM_006790.3(MYOT):c.*15T>C",
+      "title": "NM_006790.3(MYOT):c.*15T>C",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351034",
+      "name": "NM_006790.3(MYOT):c.*463C>T",
+      "title": "NM_006790.3(MYOT):c.*463C>T",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351033",
+      "name": "NM_006790.3(MYOT):c.*418T>C",
+      "title": "NM_006790.3(MYOT):c.*418T>C",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351032",
+      "name": "NM_006790.3(MYOT):c.*190C>G",
+      "title": "NM_006790.3(MYOT):c.*190C>G",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351031",
+      "name": "NM_006790.3(MYOT):c.*167A>G",
+      "title": "NM_006790.3(MYOT):c.*167A>G",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351030",
+      "name": "NM_006790.3(MYOT):c.*98G>A",
+      "title": "NM_006790.3(MYOT):c.*98G>A",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351029",
+      "name": "p.Asn467Lys",
+      "title": "NM_006790.3(MYOT):c.1401T>A (p.Asn467Lys)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351028",
+      "name": "p.Leu408=",
+      "title": "NM_006790.3(MYOT):c.1222T>C (p.Leu408=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351027",
+      "name": "NM_006790.3(MYOT):c.1190+12A>G",
+      "title": "NM_006790.3(MYOT):c.1190+12A>G",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351026",
+      "name": "NM_006790.3(MYOT):c.817-11T>C",
+      "title": "NM_006790.3(MYOT):c.817-11T>C",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351025",
+      "name": "p.Arg178His",
+      "title": "NM_006790.3(MYOT):c.533G>A (p.Arg178His)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351023",
+      "name": "p.Ala115Ser",
+      "title": "NM_006790.3(MYOT):c.343G>T (p.Ala115Ser)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351022",
+      "name": "p.Ile112Asn",
+      "title": "NM_006790.3(MYOT):c.335T>A (p.Ile112Asn)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351021",
+      "name": "NM_006790.3(MYOT):c.-89del",
+      "title": "NM_006790.3(MYOT):c.-89del",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351020",
+      "name": "NM_006790.3(MYOT):c.-165C>T",
+      "title": "NM_006790.3(MYOT):c.-165C>T",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351019",
+      "name": "NM_006790.3(MYOT):c.-233C>A",
+      "title": "NM_006790.3(MYOT):c.-233C>A",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "351018",
+      "name": "NM_006790.3(MYOT):c.-251A>G",
+      "title": "NM_006790.3(MYOT):c.-251A>G",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "291207",
+      "name": "p.Arg84=",
+      "title": "NM_006790.3(MYOT):c.252G>A (p.Arg84=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "290615",
+      "name": "p.Ala94=",
+      "title": "NM_006790.3(MYOT):c.282C>T (p.Ala94=)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "290482",
+      "name": "p.Arg485Cys",
+      "title": "NM_006790.3(MYOT):c.1453C>T (p.Arg485Cys)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "290189",
+      "name": "p.Gln12Glu",
+      "title": "NM_006790.3(MYOT):c.34C>G (p.Gln12Glu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "289900",
+      "name": "p.Ser32=",
+      "title": "NM_006790.3(MYOT):c.96T>C (p.Ser32=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "288959",
+      "name": "p.Ala429Gly",
+      "title": "NM_006790.3(MYOT):c.1286C>G (p.Ala429Gly)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "288862",
+      "name": "NM_006790.3(MYOT):c.634-14_634-10del",
+      "title": "NM_006790.3(MYOT):c.634-14_634-10del",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "288491",
+      "name": "p.Val312Leu",
+      "title": "NM_006790.3(MYOT):c.934G>T (p.Val312Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "288403",
+      "name": "p.Asn467=",
+      "title": "NM_006790.3(MYOT):c.1401T>C (p.Asn467=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "286597",
+      "name": "p.Arg188Ile",
+      "title": "NM_006790.3(MYOT):c.563G>T (p.Arg188Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "286194",
+      "name": "p.Ala425=",
+      "title": "NM_006790.3(MYOT):c.1275A>G (p.Ala425=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "285940",
+      "name": "p.Leu471=",
+      "title": "NM_006790.3(MYOT):c.1411T>C (p.Leu471=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "285934",
+      "name": "NM_006790.3(MYOT):c.531+4G>C",
+      "title": "NM_006790.3(MYOT):c.531+4G>C",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "285291",
+      "name": "p.Leu466=",
+      "title": "NM_006790.3(MYOT):c.1398T>G (p.Leu466=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "284500",
+      "name": "p.Gln43His",
+      "title": "NM_006790.3(MYOT):c.129G>C (p.Gln43His)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "283679",
+      "name": "p.Ala196=",
+      "title": "NM_006790.3(MYOT):c.588T>C (p.Ala196=)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "283490",
+      "name": "p.Arg219Gln",
+      "title": "NM_006790.3(MYOT):c.656G>A (p.Arg219Gln)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "283300",
+      "name": "p.Leu368=",
+      "title": "NM_006790.3(MYOT):c.1102C>T (p.Leu368=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "283264",
+      "name": "p.Leu471Phe",
+      "title": "NM_006790.3(MYOT):c.1413G>T (p.Leu471Phe)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "283067",
+      "name": "p.Leu21=",
+      "title": "NM_006790.3(MYOT):c.61T>C (p.Leu21=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "282196",
+      "name": "p.Glu362fs",
+      "title": "NM_006790.3(MYOT):c.1083dup (p.Glu362fs)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "282122",
+      "name": "p.Ser114=",
+      "title": "NM_006790.3(MYOT):c.342C>T (p.Ser114=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "281188",
+      "name": "p.Asn80=",
+      "title": "NM_006790.3(MYOT):c.240C>T (p.Asn80=)",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "281070",
+      "name": "p.Asn108Thr",
+      "title": "NM_006790.3(MYOT):c.323A>C (p.Asn108Thr)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "260040",
+      "name": "p.Ser274=",
+      "title": "NM_006790.3(MYOT):c.822T>C (p.Ser274=)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "260039",
+      "name": "NM_006790.3(MYOT):c.816+30A>G",
+      "title": "NM_006790.3(MYOT):c.816+30A>G",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "260038",
+      "name": "NM_006790.3(MYOT):c.634-15T>C",
+      "title": "NM_006790.3(MYOT):c.634-15T>C",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "260037",
+      "name": "p.Ser210=",
+      "title": "NM_006790.3(MYOT):c.630G>A (p.Ser210=)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "260036",
+      "name": "p.Gly191Arg",
+      "title": "NM_006790.3(MYOT):c.571G>C (p.Gly191Arg)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "260035",
+      "name": "NM_006790.3(MYOT):c.1025-41dup",
+      "title": "NM_006790.3(MYOT):c.1025-41dup",
+      "germline_classification": "Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "224697",
+      "name": "p.Pro105Leu",
+      "title": "NM_006790.3(MYOT):c.314C>T (p.Pro105Leu)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "199123",
+      "name": "p.Thr422Ile",
+      "title": "NM_006790.3(MYOT):c.1265C>T (p.Thr422Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "198846",
+      "name": "p.Arg384=",
+      "title": "NM_006790.3(MYOT):c.1152A>G (p.Arg384=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "198548",
+      "name": "p.Val336=",
+      "title": "NM_006790.3(MYOT):c.1008G>T (p.Val336=)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "198547",
+      "name": "p.Asn327=",
+      "title": "NM_006790.3(MYOT):c.981T>C (p.Asn327=)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "167319",
+      "name": "p.Glu480Gly",
+      "title": "NM_006790.3(MYOT):c.1439A>G (p.Glu480Gly)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "167318",
+      "name": "p.Asp401Glu",
+      "title": "NM_006790.3(MYOT):c.1203T>A (p.Asp401Glu)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "167317",
+      "name": "p.Gln74=",
+      "title": "NM_006790.3(MYOT):c.220= (p.Gln74=)",
+      "germline_classification": "Benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "161651",
+      "name": "p.Ser229Ile",
+      "title": "NM_006790.3(MYOT):c.686G>T (p.Ser229Ile)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "149858",
+      "name": "GRCh38/hg38 5q23.3-33.2(chr5:129847794-153353546)x3",
+      "title": "GRCh38/hg38 5q23.3-33.2(chr5:129847794-153353546)x3",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "145330",
+      "name": "GRCh38/hg38 5q31.2-31.3(chr5:137836682-140696361)x3",
+      "title": "GRCh38/hg38 5q31.2-31.3(chr5:137836682-140696361)x3",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "144268",
+      "name": "GRCh38/hg38 5q31.1-31.3(chr5:135297294-140106003)x3",
+      "title": "GRCh38/hg38 5q31.1-31.3(chr5:135297294-140106003)x3",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "129684",
+      "name": "p.Ser260=",
+      "title": "NM_006790.3(MYOT):c.780G>A (p.Ser260=)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "129683",
+      "name": "p.Gln50Arg",
+      "title": "NM_006790.3(MYOT):c.149A>G (p.Gln50Arg)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "129682",
+      "name": "p.Ile41Thr",
+      "title": "NM_006790.3(MYOT):c.122T>C (p.Ile41Thr)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "95441",
+      "name": "p.Gly206Asp",
+      "title": "NM_006790.3(MYOT):c.617G>A (p.Gly206Asp)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "95440",
+      "name": "p.Glu149Gln",
+      "title": "NM_006790.3(MYOT):c.445G>C (p.Glu149Gln)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "95439",
+      "name": "p.Ala115Thr",
+      "title": "NM_006790.3(MYOT):c.343G>A (p.Ala115Thr)",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "95438",
+      "name": "p.Ile40=",
+      "title": "NM_006790.3(MYOT):c.120T>A (p.Ile40=)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "95437",
+      "name": "NM_006790.3(MYOT):c.1190+7T>C",
+      "title": "NM_006790.3(MYOT):c.1190+7T>C",
+      "germline_classification": "Benign/Likely benign",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "95436",
+      "name": "p.Lys36fs",
+      "title": "NM_006790.3(MYOT):c.107_110del (p.Lys36fs)",
+      "germline_classification": "Uncertain significance",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "59672",
+      "name": "GRCh38/hg38 5q21.3-33.2(chr5:106619588-156124387)x1",
+      "title": "GRCh38/hg38 5q21.3-33.2(chr5:106619588-156124387)x1",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "58361",
+      "name": "GRCh38/hg38 5q31.1-31.2(chr5:133401565-138437038)x1",
+      "title": "GRCh38/hg38 5q31.1-31.2(chr5:133401565-138437038)x1",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "57483",
+      "name": "GRCh38/hg38 5q23.3-33.2(chr5:130860928-155321811)x3",
+      "title": "GRCh38/hg38 5q23.3-33.2(chr5:130860928-155321811)x3",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "30407",
+      "name": "p.Arg6His",
+      "title": "NM_006790.3(MYOT):c.17G>A (p.Arg6His)",
+      "germline_classification": "Conflicting classifications of pathogenicity",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "5839",
+      "name": "p.Ser39Phe",
+      "title": "NM_006790.3(MYOT):c.116C>T (p.Ser39Phe)",
+      "germline_classification": "Pathogenic/Likely pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "5838",
+      "name": "p.Ser95Ile",
+      "title": "NM_006790.3(MYOT):c.284G>T (p.Ser95Ile)",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "5837",
+      "name": "p.Ser60Phe",
+      "title": "NM_006790.3(MYOT):c.179C>T (p.Ser60Phe)",
+      "germline_classification": "Pathogenic/Likely pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "5836",
+      "name": "p.Ser60Cys",
+      "title": "NM_006790.3(MYOT):c.179C>G (p.Ser60Cys)",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "5835",
+      "name": "p.Ser55Phe",
+      "title": "NM_006790.3(MYOT):c.164C>T (p.Ser55Phe)",
+      "germline_classification": "Pathogenic/Likely pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    },
+    {
+      "variant_id": "5834",
+      "name": "p.Thr57Ile",
+      "title": "NM_006790.3(MYOT):c.170C>T (p.Thr57Ile)",
+      "germline_classification": "Pathogenic",
+      "review_status": "",
+      "last_evaluated": ""
+    }
+  ]
+}

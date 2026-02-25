@@ -1,0 +1,36 @@
+position,name,classification,review_status,last_evaluated,variant_id,category
+212,p.Gln212Ter,likely pathogenic,,,3065290,pathogenic
+243,p.Ile243=,likely benign,,,3696545,benign
+231,p.Ser231=,likely benign,,,2919686,benign
+245,p.Glu245=,likely benign,,,2845125,benign
+230,p.Arg230=,likely benign,,,2082671,benign
+238,p.Asn238=,likely benign,,,1988223,benign
+248,p.Tyr248=,likely benign,,,1581710,benign
+217,p.His217=,likely benign,,,1533707,benign
+214,p.Asn214=,likely benign,,,1152775,benign
+220,p.Leu220=,likely benign,,,1083095,benign
+218,p.Ala218=,likely benign,,,705173,benign
+234,p.Arg234Ser,uncertain significance,,,3646483,vus
+213,p.His213Gln,uncertain significance,,,3169241,vus
+247,p.Phe247Cys,uncertain significance,,,2872869,vus
+218,p.Ala218Val,uncertain significance,,,2867614,vus
+229,p.Ser229Gly,uncertain significance,,,2801249,vus
+226,p.Gln226Leu,uncertain significance,,,2784360,vus
+223,p.Pro223Ser,uncertain significance,,,2128688,vus
+237,p.Val237Met,uncertain significance,,,2127450,vus
+231,p.Ser231Pro,uncertain significance,,,1956546,vus
+241,p.Asp241Tyr,uncertain significance,,,1806909,vus
+242,p.Ala242Val,uncertain significance,,,1719739,vus
+251,p.Arg251His,uncertain significance,,,1038438,vus
+251,p.Arg251Cys,uncertain significance,,,1037437,vus
+214,p.Asn214Lys,uncertain significance,,,1020719,vus
+219,p.Arg219Ter,uncertain significance,,,1018279,vus
+227,p.Val227fs,uncertain significance,,,943798,vus
+234,p.Arg234Lys,uncertain significance,,,853618,vus
+229,p.Ser229Asn,uncertain significance,,,839777,vus
+217,p.His217Arg,uncertain significance,,,662891,vus
+218,p.Ala218Glu,uncertain significance,,,567277,vus
+227,p.Val227Ile,uncertain significance,,,498622,vus
+219,p.Arg219Gln,uncertain significance,,,283490,vus
+229,p.Ser229Ile,uncertain significance,,,161651,vus
+228,p.Arg228Lys,,,,4311304,other

@@ -1,0 +1,381 @@
+position,name,classification,review_status,last_evaluated,variant_id,category
+371,p.Gln371Ter,likely pathogenic,,,4687901,pathogenic
+49,p.Glu49fs,likely pathogenic,,,3390979,pathogenic
+212,p.Gln212Ter,likely pathogenic,,,3065290,pathogenic
+414,p.Asn414=,conflicting classifications of pathogenicity,,,995619,pathogenic
+486,p.Leu486=,conflicting classifications of pathogenicity,,,906366,pathogenic
+198,p.Val198=,conflicting classifications of pathogenicity,,,598482,pathogenic
+290,p.Val290=,conflicting classifications of pathogenicity,,,598417,pathogenic
+85,p.Val85=,conflicting classifications of pathogenicity,,,596617,pathogenic
+455,p.Arg455Gln,conflicting classifications of pathogenicity,,,583005,pathogenic
+120,p.Tyr120Cys,conflicting classifications of pathogenicity,,,533012,pathogenic
+133,p.Pro133Leu,conflicting classifications of pathogenicity,,,533010,pathogenic
+138,p.Asn138=,conflicting classifications of pathogenicity,,,501733,pathogenic
+439,p.Asp439=,conflicting classifications of pathogenicity,,,500743,pathogenic
+462,p.Lys462=,conflicting classifications of pathogenicity,,,498052,pathogenic
+445,p.Asn445=,conflicting classifications of pathogenicity,,,387672,pathogenic
+467,p.Asn467Lys,conflicting classifications of pathogenicity,,,351029,pathogenic
+408,p.Leu408=,conflicting classifications of pathogenicity,,,351028,pathogenic
+178,p.Arg178His,conflicting classifications of pathogenicity,,,351025,pathogenic
+115,p.Ala115Ser,conflicting classifications of pathogenicity,,,351023,pathogenic
+84,p.Arg84=,conflicting classifications of pathogenicity,,,291207,pathogenic
+485,p.Arg485Cys,conflicting classifications of pathogenicity,,,290482,pathogenic
+32,p.Ser32=,conflicting classifications of pathogenicity,,,289900,pathogenic
+429,p.Ala429Gly,conflicting classifications of pathogenicity,,,288959,pathogenic
+467,p.Asn467=,conflicting classifications of pathogenicity,,,288403,pathogenic
+425,p.Ala425=,conflicting classifications of pathogenicity,,,286194,pathogenic
+471,p.Leu471=,conflicting classifications of pathogenicity,,,285940,pathogenic
+466,p.Leu466=,conflicting classifications of pathogenicity,,,285291,pathogenic
+368,p.Leu368=,conflicting classifications of pathogenicity,,,283300,pathogenic
+21,p.Leu21=,conflicting classifications of pathogenicity,,,283067,pathogenic
+114,p.Ser114=,conflicting classifications of pathogenicity,,,282122,pathogenic
+108,p.Asn108Thr,conflicting classifications of pathogenicity,,,281070,pathogenic
+384,p.Arg384=,conflicting classifications of pathogenicity,,,198846,pathogenic
+480,p.Glu480Gly,conflicting classifications of pathogenicity,,,167319,pathogenic
+401,p.Asp401Glu,conflicting classifications of pathogenicity,,,167318,pathogenic
+40,p.Ile40=,conflicting classifications of pathogenicity,,,95438,pathogenic
+6,p.Arg6His,conflicting classifications of pathogenicity,,,30407,pathogenic
+39,p.Ser39Phe,pathogenic/likely pathogenic,,,5839,pathogenic
+95,p.Ser95Ile,pathogenic,,,5838,pathogenic
+60,p.Ser60Phe,pathogenic/likely pathogenic,,,5837,pathogenic
+60,p.Ser60Cys,pathogenic,,,5836,pathogenic
+55,p.Ser55Phe,pathogenic/likely pathogenic,,,5835,pathogenic
+57,p.Thr57Ile,pathogenic,,,5834,pathogenic
+13,p.Ser13=,likely benign,,,3768671,benign
+433,p.Thr433=,likely benign,,,3729496,benign
+366,p.Val366=,likely benign,,,3729050,benign
+478,p.Asn478=,likely benign,,,3697074,benign
+243,p.Ile243=,likely benign,,,3696545,benign
+379,p.Lys379=,likely benign,,,3666038,benign
+137,p.Ala137=,likely benign,,,3649578,benign
+282,p.Ser282=,likely benign,,,3640966,benign
+76,p.His76=,likely benign,,,3612959,benign
+427,p.Asn427=,likely benign,,,2998468,benign
+93,p.Pro93=,likely benign,,,2991665,benign
+172,p.Leu172=,likely benign,,,2991380,benign
+231,p.Ser231=,likely benign,,,2919686,benign
+4,p.Tyr4=,likely benign,,,2918818,benign
+493,p.Tyr493=,likely benign,,,2913234,benign
+66,p.Ser66=,likely benign,,,2904515,benign
+165,p.Leu165=,likely benign,,,2901606,benign
+69,p.Phe69=,likely benign,,,2898275,benign
+63,p.Thr63=,likely benign,,,2869487,benign
+245,p.Glu245=,likely benign,,,2845125,benign
+300,p.Val300=,likely benign,,,2834586,benign
+309,p.Ile309=,likely benign,,,2807400,benign
+189,p.Leu189=,likely benign,,,2779087,benign
+373,p.Ser373=,likely benign,,,2745351,benign
+285,p.Leu285=,likely benign,,,2732916,benign
+475,p.Gln475=,likely benign,,,2693284,benign
+347,p.Arg347=,likely benign,,,2189795,benign
+324,p.Val324=,likely benign,,,2100161,benign
+52,p.Phe52=,likely benign,,,2092959,benign
+157,p.Leu157=,likely benign,,,2088399,benign
+389,p.Val389=,likely benign,,,2085360,benign
+230,p.Arg230=,likely benign,,,2082671,benign
+238,p.Asn238=,likely benign,,,1988223,benign
+206,p.Gly206=,likely benign,,,1674276,benign
+174,p.Asn174=,likely benign,,,1670802,benign
+16,p.Pro16=,likely benign,,,1658019,benign
+173,p.His173=,likely benign,,,1636671,benign
+106,p.Asp106=,likely benign,,,1620918,benign
+153,p.Ser153=,likely benign,,,1615369,benign
+265,p.Arg265=,likely benign,,,1608781,benign
+83,p.Gln83=,likely benign,,,1584358,benign
+248,p.Tyr248=,likely benign,,,1581710,benign
+363,p.Gly363=,likely benign,,,1581499,benign
+301,p.Ser301=,likely benign,,,1577394,benign
+217,p.His217=,likely benign,,,1533707,benign
+317,p.Asp317=,likely benign,,,1161955,benign
+376,p.Pro376=,likely benign,,,1156992,benign
+214,p.Asn214=,likely benign,,,1152775,benign
+140,p.Lys140=,likely benign,,,1144788,benign
+398,p.Leu398=,likely benign,,,1085198,benign
+220,p.Leu220=,likely benign,,,1083095,benign
+340,p.Val340=,likely benign,,,1079821,benign
+315,p.Ala315Thr,likely benign,,,1078920,benign
+412,p.Asp412=,likely benign,,,1078343,benign
+463,p.Tyr463=,likely benign,,,1013270,benign
+422,p.Thr422=,likely benign,,,955677,benign
+322,p.Ala322=,likely benign,,,842280,benign
+281,p.Val281=,likely benign,,,809803,benign
+449,p.Pro449fs,likely benign,,,798220,benign
+296,p.His296=,likely benign,,,771669,benign
+181,p.Tyr181=,likely benign,,,764229,benign
+146,p.Pro146=,likely benign,,,761955,benign
+484,p.Gln484=,likely benign,,,760086,benign
+308,p.Leu308=,likely benign,,,716346,benign
+127,p.Gln127=,likely benign,,,707187,benign
+218,p.Ala218=,likely benign,,,705173,benign
+333,p.Thr333=,likely benign,,,533015,benign
+425,p.Ala425=,likely benign,,,533014,benign
+17,p.Cys17Arg,likely benign,,,464374,benign
+157,p.Leu157=,likely benign,,,464373,benign
+74,p.Gln74Lys,benign/likely benign,,,464369,benign
+468,p.Gly468=,likely benign,,,464367,benign
+286,p.Asn286=,likely benign,,,389224,benign
+80,p.Asn80=,benign,,,281188,benign
+274,p.Ser274=,benign/likely benign,,,260040,benign
+210,p.Ser210=,benign/likely benign,,,260037,benign
+191,p.Gly191Arg,benign/likely benign,,,260036,benign
+336,p.Val336=,benign/likely benign,,,198548,benign
+327,p.Asn327=,benign/likely benign,,,198547,benign
+74,p.Gln74=,benign,,,167317,benign
+260,p.Ser260=,benign/likely benign,,,129684,benign
+50,p.Gln50Arg,benign/likely benign,,,129683,benign
+206,p.Gly206Asp,benign/likely benign,,,95441,benign
+149,p.Glu149Gln,benign/likely benign,,,95440,benign
+115,p.Ala115Thr,benign/likely benign,,,95439,benign
+376,p.Pro376Leu,uncertain significance,,,4625658,vus
+35,p.Thr35Asn,uncertain significance,,,4535996,vus
+148,p.His148Asn,uncertain significance,,,4116131,vus
+273,p.Val273Met,uncertain significance,,,4116130,vus
+18,p.Gly18Ala,uncertain significance,,,4116129,vus
+36,p.Lys36Glu,uncertain significance,,,4083792,vus
+345,p.His345Asp,uncertain significance,,,4079346,vus
+187,p.Arg187Cys,uncertain significance,,,4079344,vus
+43,p.Gln43=,uncertain significance,,,4079343,vus
+58,p.Leu58Gln,uncertain significance,,,3916661,vus
+454,p.Leu454Phe,uncertain significance,,,3916660,vus
+62,p.Ile62Thr,uncertain significance,,,3916659,vus
+494,p.Glu494Asp,uncertain significance,,,3916658,vus
+420,p.Trp420Cys,uncertain significance,,,3916657,vus
+126,p.Gly126Ser,uncertain significance,,,3897476,vus
+40,p.Ile40Thr,uncertain significance,,,3877230,vus
+185,p.Met185Ile,uncertain significance,,,3877229,vus
+475,p.Gln475Ter,uncertain significance,,,3780003,vus
+38,p.Ser38Tyr,uncertain significance,,,3712836,vus
+485,p.Arg485Ser,uncertain significance,,,3701227,vus
+475,p.Gln475His,uncertain significance,,,3699701,vus
+495,p.Ser495Gly,uncertain significance,,,3697740,vus
+117,p.Asp117Gly,uncertain significance,,,3679893,vus
+47,p.Cys47Arg,uncertain significance,,,3673870,vus
+471,p.Leu471Phe,uncertain significance,,,3672082,vus
+123,p.Ser123Thr,uncertain significance,,,3665813,vus
+286,p.Asn286His,uncertain significance,,,3660478,vus
+43,p.Gln43Pro,uncertain significance,,,3652000,vus
+136,p.Thr136Ser,uncertain significance,,,3649540,vus
+234,p.Arg234Ser,uncertain significance,,,3646483,vus
+204,p.Asp204Tyr,uncertain significance,,,3630475,vus
+495,p.Ser495Asn,uncertain significance,,,3616965,vus
+124,p.Ser124Leu,uncertain significance,,,3591759,vus
+408,p.Leu408Phe,uncertain significance,,,3401985,vus
+389,p.Val389Ala,uncertain significance,,,3401984,vus
+86,p.Thr86Ile,uncertain significance,,,3401983,vus
+281,p.Val281Met,uncertain significance,,,3401981,vus
+258,p.Asn258Asp,uncertain significance,,,3401980,vus
+470,p.Gly470Asp,uncertain significance,,,3388267,vus
+4,p.Tyr4Ter,uncertain significance,,,3384837,vus
+71,p.Ala71Gly,uncertain significance,,,3341482,vus
+186,p.Ala186Thr,uncertain significance,,,3298108,vus
+445,p.Asn445Lys,uncertain significance,,,3298107,vus
+85,p.Val85Ala,uncertain significance,,,3298106,vus
+481,p.Gly481del,uncertain significance,,,3233725,vus
+213,p.His213Gln,uncertain significance,,,3169241,vus
+492,p.Leu492Phe,uncertain significance,,,3169209,vus
+283,p.Trp283Ter,uncertain significance,,,3041684,vus
+5,p.Glu5Lys,uncertain significance,,,3011844,vus
+48,p.Thr48Arg,uncertain significance,,,2994371,vus
+464,p.Leu464Phe,uncertain significance,,,2981072,vus
+475,p.Gln475Pro,uncertain significance,,,2975121,vus
+401,p.Asp401Gly,uncertain significance,,,2963618,vus
+143,p.Pro143Ser,uncertain significance,,,2915037,vus
+21,p.Leu21Met,uncertain significance,,,2914572,vus
+376,p.Pro376Ala,uncertain significance,,,2912381,vus
+381,p.Phe381Ser,uncertain significance,,,2911835,vus
+59,p.Ser59Asn,uncertain significance,,,2891816,vus
+362,p.Glu362Asp,uncertain significance,,,2888415,vus
+247,p.Phe247Cys,uncertain significance,,,2872869,vus
+218,p.Ala218Val,uncertain significance,,,2867614,vus
+463,p.Tyr463_Leu464insTer,uncertain significance,,,2853567,vus
+403,p.Thr403Ile,uncertain significance,,,2846471,vus
+466,p.Leu466Phe,uncertain significance,,,2829237,vus
+229,p.Ser229Gly,uncertain significance,,,2801249,vus
+63,p.Thr63Ile,uncertain significance,,,2797504,vus
+226,p.Gln226Leu,uncertain significance,,,2784360,vus
+457,p.Arg457=,uncertain significance,,,2782972,vus
+376,p.Pro376Thr,uncertain significance,,,2763120,vus
+188,p.Arg188fs,uncertain significance,,,2751092,vus
+158,p.Ile158Thr,uncertain significance,,,2747787,vus
+11,p.Ile11Thr,uncertain significance,,,2734790,vus
+6,p.Arg6Gly,uncertain significance,,,2732133,vus
+167,p.Cys167Tyr,uncertain significance,,,2728892,vus
+259,p.Met259Arg,uncertain significance,,,2728798,vus
+436,p.Thr436Lys,uncertain significance,,,2694867,vus
+377,p.Pro377Thr,uncertain significance,,,2694184,vus
+469,p.Lys469Arg,uncertain significance,,,2631086,vus
+56,p.Ser56Leu,uncertain significance,,,2627978,vus
+135,p.Gln135Pro,uncertain significance,,,2605216,vus
+196,p.Ala196Thr,uncertain significance,,,2547130,vus
+455,p.Arg455Trp,uncertain significance,,,2498054,vus
+458,p.Pro458Thr,uncertain significance,,,2497844,vus
+140,p.Lys140Met,uncertain significance,,,2483962,vus
+446,p.Gln446fs,uncertain significance,,,2445938,vus
+188,p.Arg188Lys,uncertain significance,,,2433995,vus
+75,p.Gln75His,uncertain significance,,,2433994,vus
+259,p.Met259Val,uncertain significance,,,2433993,vus
+94,p.Ala94Thr,uncertain significance,,,2433992,vus
+131,p.Ala131Val,uncertain significance,,,2433989,vus
+362,p.Glu362Lys,uncertain significance,,,2433988,vus
+137,p.Ala137Thr,uncertain significance,,,2433987,vus
+186,p.Ala186Ser,uncertain significance,,,2433986,vus
+57,p.Thr57fs,uncertain significance,,,2433985,vus
+412,p.Asp412His,uncertain significance,,,2433983,vus
+170,p.Thr170Pro,uncertain significance,,,2433982,vus
+181,p.Tyr181His,uncertain significance,,,2339269,vus
+26,p.Pro26Ser,uncertain significance,,,2323828,vus
+460,p.Phe460Leu,uncertain significance,,,2300633,vus
+311,p.Glu311Gln,uncertain significance,,,2262106,vus
+162,p.Glu162Lys,uncertain significance,,,2246814,vus
+485,p.Arg485His,uncertain significance,,,2201644,vus
+456,p.Val456Ile,uncertain significance,,,2199001,vus
+328,p.Arg328Lys,uncertain significance,,,2198603,vus
+373,p.Ser373Leu,uncertain significance,,,2167725,vus
+289,p.Thr289Arg,uncertain significance,,,2156349,vus
+40,p.Ile40Val,uncertain significance,,,2153910,vus
+432,p.Thr432Ser,uncertain significance,,,2152659,vus
+122,p.Gln122Ter,uncertain significance,,,2150491,vus
+371,p.Gln371His,uncertain significance,,,2141282,vus
+223,p.Pro223Ser,uncertain significance,,,2128688,vus
+237,p.Val237Met,uncertain significance,,,2127450,vus
+480,p.Glu480del,uncertain significance,,,2126734,vus
+473,p.Val473fs,uncertain significance,,,2124319,vus
+295,p.Leu295Trp,uncertain significance,,,2115146,vus
+392,p.Asn392Ser,uncertain significance,,,2113405,vus
+18,p.Gly18Val,uncertain significance,,,2103106,vus
+106,p.Asp106Glu,uncertain significance,,,2102639,vus
+336,p.Val336Leu,uncertain significance,,,2100162,vus
+17,p.Cys17Ser,uncertain significance,,,2094657,vus
+312,p.Val312Ala,uncertain significance,,,2066281,vus
+6,p.Arg6Cys,uncertain significance,,,2059499,vus
+175,p.Gly175Val,uncertain significance,,,2041943,vus
+441,p.Thr441=,uncertain significance,,,2041646,vus
+178,p.Arg178Cys,uncertain significance,,,2040423,vus
+205,p.Ser205Thr,uncertain significance,,,2012662,vus
+411,p.Lys411Gln,uncertain significance,,,1999064,vus
+45,p.Arg45His,uncertain significance,,,1988956,vus
+441,p.Thr441Met,uncertain significance,,,1983651,vus
+440,p.Val440Ile,uncertain significance,,,1978157,vus
+80,p.Asn80Ser,uncertain significance,,,1974941,vus
+231,p.Ser231Pro,uncertain significance,,,1956546,vus
+443,p.Arg443Gly,uncertain significance,,,1954382,vus
+46,p.Gln46Arg,uncertain significance,,,1941101,vus
+443,p.Arg443His,uncertain significance,,,1912409,vus
+390,p.Gln390Ter,uncertain significance,,,1904307,vus
+178,p.Arg178Leu,uncertain significance,,,1901817,vus
+241,p.Asp241Tyr,uncertain significance,,,1806909,vus
+272,p.Lys272Thr,uncertain significance,,,1720359,vus
+242,p.Ala242Val,uncertain significance,,,1719739,vus
+485,p.Arg485Leu,uncertain significance,,,1715301,vus
+56,p.Ser56del,uncertain significance,,,1712798,vus
+292,p.Ser292Ter,uncertain significance,,,1675992,vus
+401,p.Asp401Tyr,uncertain significance,,,1522683,vus
+397,p.Ser397=,uncertain significance,,,1498343,vus
+418,p.Ala418Val,uncertain significance,,,1468116,vus
+378,p.Pro378Ala,uncertain significance,,,1464480,vus
+254,p.Gln254His,uncertain significance,,,1462429,vus
+494,p.Glu494Ala,uncertain significance,,,1446623,vus
+443,p.Arg443Cys,uncertain significance,,,1426111,vus
+464,p.Leu464Ser,uncertain significance,,,1405159,vus
+328,p.Arg328Gly,uncertain significance,,,1402692,vus
+177,p.Gln177Glu,uncertain significance,,,1397935,vus
+45,p.Arg45Leu,uncertain significance,,,1391952,vus
+17,p.Cys17Tyr,uncertain significance,,,1391939,vus
+319,p.Gly319Ala,uncertain significance,,,1389760,vus
+184,p.Lys184Asn,uncertain significance,,,1382936,vus
+470,p.Gly470Ala,uncertain significance,,,1382353,vus
+198,p.Val198Ala,uncertain significance,,,1379723,vus
+142,p.Ile142Val,uncertain significance,,,1367376,vus
+493,p.Tyr493Cys,uncertain significance,,,1357386,vus
+320,p.Ala320Val,uncertain significance,,,1346145,vus
+100,p.Ile100Val,uncertain significance,,,1163258,vus
+46,p.Gln46Leu,uncertain significance,,,1057253,vus
+51,p.Arg51Gly,uncertain significance,,,1056349,vus
+150,p.Ile150Thr,uncertain significance,,,1056080,vus
+339,p.Asp339Asn,uncertain significance,,,1053848,vus
+146,p.Pro146Ser,uncertain significance,,,1046160,vus
+481,p.Gly481Glu,uncertain significance,,,1044378,vus
+251,p.Arg251His,uncertain significance,,,1038438,vus
+251,p.Arg251Cys,uncertain significance,,,1037437,vus
+466,p.Leu466Arg,uncertain significance,,,1030156,vus
+84,p.Arg84Ser,uncertain significance,,,1026703,vus
+23,p.Pro23Thr,uncertain significance,,,1025934,vus
+171,p.Leu171Phe,uncertain significance,,,1025125,vus
+203,p.Asp203Glu,uncertain significance,,,1023197,vus
+431,p.Val431Met,uncertain significance,,,1021569,vus
+214,p.Asn214Lys,uncertain significance,,,1020719,vus
+219,p.Arg219Ter,uncertain significance,,,1018279,vus
+486,p.Leu486Ser,uncertain significance,,,1016403,vus
+317,p.Asp317Glu,uncertain significance,,,1005712,vus
+129,p.Ile129Val,uncertain significance,,,1001863,vus
+164,p.Lys164Gln,uncertain significance,,,970619,vus
+187,p.Arg187His,uncertain significance,,,961301,vus
+175,p.Gly175Glu,uncertain significance,,,960021,vus
+362,p.Glu362Gln,uncertain significance,,,953464,vus
+457,p.Arg457Gln,uncertain significance,,,950692,vus
+78,p.Gly78Ser,uncertain significance,,,950553,vus
+227,p.Val227fs,uncertain significance,,,943798,vus
+319,p.Gly319Glu,uncertain significance,,,928482,vus
+64,p.Met64Lys,uncertain significance,,,906250,vus
+48,p.Thr48Ile,uncertain significance,,,906249,vus
+116,p.Met116Ile,uncertain significance,,,903901,vus
+184,p.Lys184Gln,uncertain significance,,,871837,vus
+491,p.Gly491Arg,uncertain significance,,,858164,vus
+234,p.Arg234Lys,uncertain significance,,,853618,vus
+49,p.Glu49Asp,uncertain significance,,,852985,vus
+473,p.Val473Ala,uncertain significance,,,847336,vus
+395,p.Arg395Gln,uncertain significance,,,842635,vus
+229,p.Ser229Asn,uncertain significance,,,839777,vus
+287,p.Gly287Arg,uncertain significance,,,809804,vus
+270,p.Asp270=,uncertain significance,,,809802,vus
+349,p.Pro349Leu,uncertain significance,,,689568,vus
+61,p.His61Pro,uncertain significance,,,664775,vus
+217,p.His217Arg,uncertain significance,,,662891,vus
+399,p.Tyr399His,uncertain significance,,,657756,vus
+28,p.Thr28Ile,uncertain significance,,,657689,vus
+29,p.Ser29Phe,uncertain significance,,,657688,vus
+387,p.Glu387Lys,uncertain significance,,,657395,vus
+131,p.Ala131Glu,uncertain significance,,,655808,vus
+380,p.Leu380Pro,uncertain significance,,,650010,vus
+262,p.Asp262His,uncertain significance,,,641132,vus
+155,p.Glu155Ala,uncertain significance,,,598678,vus
+403,p.Thr403Ser,uncertain significance,,,598419,vus
+210,p.Ser210Leu,uncertain significance,,,598376,vus
+261,p.Ile261Thr,uncertain significance,,,596642,vus
+23,p.Pro23Ser,uncertain significance,,,596221,vus
+376,p.Pro376Ser,uncertain significance,,,595401,vus
+270,p.Asp270His,uncertain significance,,,594257,vus
+1,p.Met1Leu,uncertain significance,,,580989,vus
+455,p.Arg455Pro,uncertain significance,,,580973,vus
+49,p.Glu49Gln,uncertain significance,,,571511,vus
+218,p.Ala218Glu,uncertain significance,,,567277,vus
+313,p.Val313Ile,uncertain significance,,,533011,vus
+333,p.Thr333Ile,uncertain significance,,,521779,vus
+434,p.Cys434Arg,uncertain significance,,,502240,vus
+86,p.Thr86Lys,uncertain significance,,,499699,vus
+227,p.Val227Ile,uncertain significance,,,498622,vus
+33,p.Ser33Ile,uncertain significance,,,464376,vus
+131,p.Ala131Ser,uncertain significance,,,464372,vus
+129,p.Ile129Met,uncertain significance,,,464371,vus
+125,p.Ala125fs,uncertain significance,,,464370,vus
+499,p.Ter499Tyr,uncertain significance,,,464368,vus
+449,p.Pro449Ala,uncertain significance,,,464366,vus
+253,p.Ile253Thr,uncertain significance,,,432877,vus
+112,p.Ile112Asn,uncertain significance,,,351022,vus
+94,p.Ala94=,uncertain significance,,,290615,vus
+12,p.Gln12Glu,uncertain significance,,,290189,vus
+312,p.Val312Leu,uncertain significance,,,288491,vus
+188,p.Arg188Ile,uncertain significance,,,286597,vus
+43,p.Gln43His,uncertain significance,,,284500,vus
+196,p.Ala196=,uncertain significance,,,283679,vus
+219,p.Arg219Gln,uncertain significance,,,283490,vus
+471,p.Leu471Phe,uncertain significance,,,283264,vus
+362,p.Glu362fs,uncertain significance,,,282196,vus
+105,p.Pro105Leu,uncertain significance,,,224697,vus
+422,p.Thr422Ile,uncertain significance,,,199123,vus
+229,p.Ser229Ile,uncertain significance,,,161651,vus
+41,p.Ile41Thr,uncertain significance,,,129682,vus
+36,p.Lys36fs,uncertain significance,,,95436,vus
+228,p.Arg228Lys,,,,4311304,other
+122,p.Gln122His,,,,4311303,other
+74,p.Gln74Ter,,,,4311301,other

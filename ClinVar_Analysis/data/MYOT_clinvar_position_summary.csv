@@ -1,0 +1,42 @@
+position,total_variants,pathogenic_count,benign_count,vus_count,other_count,variant_names,interpretation
+212,1,1,0,0,0,p.Gln212Ter,clinically_significant
+213,1,0,0,1,0,p.His213Gln,uncertain
+214,2,0,1,1,0,p.Asn214=; p.Asn214Lys,mixed
+215,0,0,0,0,0,,no_data
+216,0,0,0,0,0,,no_data
+217,2,0,1,1,0,p.His217=; p.His217Arg,mixed
+218,3,0,1,2,0,p.Ala218=; p.Ala218Val; p.Ala218Glu,mixed
+219,2,0,0,2,0,p.Arg219Ter; p.Arg219Gln,uncertain
+220,1,0,1,0,0,p.Leu220=,likely_tolerant
+221,0,0,0,0,0,,no_data
+222,0,0,0,0,0,,no_data
+223,1,0,0,1,0,p.Pro223Ser,uncertain
+224,0,0,0,0,0,,no_data
+225,0,0,0,0,0,,no_data
+226,1,0,0,1,0,p.Gln226Leu,uncertain
+227,2,0,0,2,0,p.Val227fs; p.Val227Ile,uncertain
+228,1,0,0,0,1,p.Arg228Lys,mixed
+229,3,0,0,3,0,p.Ser229Gly; p.Ser229Asn; p.Ser229Ile,uncertain
+230,1,0,1,0,0,p.Arg230=,likely_tolerant
+231,2,0,1,1,0,p.Ser231=; p.Ser231Pro,mixed
+232,0,0,0,0,0,,no_data
+233,0,0,0,0,0,,no_data
+234,2,0,0,2,0,p.Arg234Ser; p.Arg234Lys,uncertain
+235,0,0,0,0,0,,no_data
+236,0,0,0,0,0,,no_data
+237,1,0,0,1,0,p.Val237Met,uncertain
+238,1,0,1,0,0,p.Asn238=,likely_tolerant
+239,0,0,0,0,0,,no_data
+240,0,0,0,0,0,,no_data
+241,1,0,0,1,0,p.Asp241Tyr,uncertain
+242,1,0,0,1,0,p.Ala242Val,uncertain
+243,1,0,1,0,0,p.Ile243=,likely_tolerant
+244,0,0,0,0,0,,no_data
+245,1,0,1,0,0,p.Glu245=,likely_tolerant
+246,0,0,0,0,0,,no_data
+247,1,0,0,1,0,p.Phe247Cys,uncertain
+248,1,0,1,0,0,p.Tyr248=,likely_tolerant
+249,0,0,0,0,0,,no_data
+250,0,0,0,0,0,,no_data
+251,2,0,0,2,0,p.Arg251His; p.Arg251Cys,uncertain
+252,0,0,0,0,0,,no_data

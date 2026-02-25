@@ -1,0 +1,65 @@
+================================================================================
+ClinVar ANALYSIS REPORT — MYOT
+================================================================================
+
+Gene            : MYOT
+Transcript      : NM_006790.3
+Motif Region    : 212-252 (41 residues)
+Threonine Pos   : T232
+
+================================================================================
+OVERALL STATISTICS
+================================================================================
+
+Total ClinVar variants loaded: 380
+
+Variant Classification:
+  Pathogenic/Likely pathogenic : 42
+  Benign/Likely benign         : 85
+  VUS/Uncertain                : 250
+  Other                        : 3
+
+================================================================================
+MOTIF REGION (212-252)
+================================================================================
+
+Variants in motif region: 35
+  Pathogenic : 1
+  Benign     : 10
+  VUS        : 23
+
+Position-Level Summary:
+  Positions with variants : 24/41
+  Coverage                : 58.5%
+
+Position Interpretations:
+  no_data                  :  17
+  uncertain                :  12
+  likely_tolerant          :   6
+  mixed                    :   5
+  clinically_significant   :   1
+
+================================================================================
+CLINICALLY SIGNIFICANT POSITIONS
+================================================================================
+
+Position 212:
+  Total variants : 1
+  Pathogenic     : 1
+  Variants       : p.Gln212Ter
+
+================================================================================
+OUTPUT FILES
+================================================================================
+
+Data    : /home/allswell/Downloads/COMPLETED_PIPELINE_02_11_2026/ClinVar_Analysis/data
+Plots   : /home/allswell/Downloads/COMPLETED_PIPELINE_02_11_2026/ClinVar_Analysis/plots
+
+Generated Files:
+  MYOT_clinvar_all_variants.csv
+  MYOT_clinvar_motif_variants.csv
+  MYOT_clinvar_position_summary.csv
+  MYOT_clinvar_classification_pie.png
+  MYOT_clinvar_variant_distribution.png
+
+================================================================================

@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllsWell BLAST Analysis Report - MYOT</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 20px; background-color: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #2E86AB; text-align: center; border-bottom: 3px solid #2E86AB; padding-bottom: 10px; }
+        h2 { color: #A23B72; border-bottom: 2px solid #A23B72; padding-bottom: 5px; }
+        h3 { color: #F18F01; }
+        .summary-box { background-color: #f8f9fa; padding: 20px; border-radius: 8px; margin: 20px 0; border-left: 5px solid #2E86AB; }
+        .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+        .stat-card { background-color: #e3f2fd; padding: 15px; border-radius: 8px; text-align: center; border: 1px solid #bbdefb; }
+        .stat-value { font-size: 24px; font-weight: bold; color: #1976d2; }
+        .stat-label { font-size: 14px; color: #666; margin-top: 5px; }
+        .viz-container { text-align: center; margin: 30px 0; }
+        .viz-container img { max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #2E86AB; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        .timestamp { text-align: right; color: #666; font-size: 12px; }
+        .alert { padding: 15px; margin: 20px 0; border-radius: 5px; }
+        .alert-info { background-color: #d1ecf1; border: 1px solid #bee5eb; color: #0c5460; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧬 AllsWell BLAST Analysis Report</h1>
+        <div class="timestamp">Generated: 2026-02-12 11:53:23</div>
+        
+        <div class="summary-box">
+            <h2>📊 Analysis Summary</h2>
+            <p><strong>Gene:</strong> MYOT</p>
+            <p><strong>Query Length:</strong> 41 amino acids</p>
+            <p><strong>Total BLAST Hits:</strong> 1491</p>
+        </div>
+        
+        <h2>📈 Key Statistics</h2>
+        <div class="stat-grid">
+            <div class="stat-card">
+                <div class="stat-value">1491</div>
+                <div class="stat-label">Total Hits</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">755</div>
+                <div class="stat-label">Unique Organisms</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">69.3%</div>
+                <div class="stat-label">Average Identity</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">100.6%</div>
+                <div class="stat-label">Average Coverage</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">4.93e-17</div>
+                <div class="stat-label">Best E-value</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">82.8</div>
+                <div class="stat-label">Best Bit Score</div>
+            </div>
+        </div>
+        
+        <h2>📊 Visualizations</h2>
+        
+        <div class="viz-container">
+            <h3>Taxonomic Distribution</h3>
+            <img src="MYOT_taxonomic_distribution.png" alt="Taxonomic Distribution">
+        </div>
+        
+        <div class="viz-container">
+            <h3>Hit Quality Distribution</h3>
+            <img src="MYOT_quality_distribution.png" alt="Quality Distribution">
+        </div>
+        
+        <div class="viz-container">
+            <h3>Sequence Identity Distribution</h3>
+            <img src="MYOT_identity_distribution.png" alt="Identity Distribution">
+        </div>
+        
+        <div class="viz-container">
+            <h3>Query Coverage Distribution</h3>
+            <img src="MYOT_coverage_distribution.png" alt="Coverage Distribution">
+        </div>
+        
+        <div class="viz-container">
+            <h3>Top Species Distribution</h3>
+            <img src="MYOT_top_species.png" alt="Top Species Distribution">
+        </div>
+        
+        <div class="viz-container">
+            <h3>Animal Categories</h3>
+            <img src="MYOT_animal_categories.png" alt="Animal Categories">
+        </div>
+        
+        <h2>🎯 Top 20 BLAST Hits</h2>
+        <table>
+            <tr>
+                <th>Rank</th>
+                <th>Accession</th>
+                <th>Organism</th>
+                <th>Identity (%)</th>
+                <th>Coverage (%)</th>
+                <th>E-value</th>
+                <th>Bit Score</th>
+            </tr>
+            
+            <tr>
+                <td>1</td>
+                <td>ABF57020</td>
+                <td>Sus scrofa</td>
+                <td>92.7</td>
+                <td>100.0</td>
+                <td>4.93e-17</td>
+                <td>80.5</td>
+            </tr>
+                
+            <tr>
+                <td>2</td>
+                <td>NP_001129412</td>
+                <td>Homo sapiens</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>7.34e-17</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>3</td>
+                <td>XP_054541164</td>
+                <td>Pan troglodytes</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>7.98e-17</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>4</td>
+                <td>PNJ59606</td>
+                <td>Pongo abelii</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>7.98e-17</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>5</td>
+                <td>NP_001287840</td>
+                <td>Homo sapiens</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>1.16e-16</td>
+                <td>82.8</td>
+            </tr>
+                
+            <tr>
+                <td>6</td>
+                <td>PNI49861</td>
+                <td>Pan troglodytes</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>1.16e-16</td>
+                <td>82.8</td>
+            </tr>
+                
+            <tr>
+                <td>7</td>
+                <td>PNJ59607</td>
+                <td>Pongo abelii</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>1.21e-16</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>8</td>
+                <td>XP_054541163</td>
+                <td>Pan troglodytes</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>1.31e-16</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>9</td>
+                <td>WCP16400</td>
+                <td>Homo sapiens</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>2.05e-16</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>10</td>
+                <td>Q9UBF9</td>
+                <td>Homo sapiens</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>2.07e-16</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>11</td>
+                <td>NP_006781</td>
+                <td>synthetic construct</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>2.13e-16</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>12</td>
+                <td>ACT64576</td>
+                <td>synthetic construct</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>2.17e-16</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>13</td>
+                <td>BAG35604</td>
+                <td>Homo sapiens</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>2.17e-16</td>
+                <td>82.4</td>
+            </tr>
+                
+            <tr>
+                <td>14</td>
+                <td>XP_004042611</td>
+                <td>Gorilla gorilla gorilla</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>2.30e-16</td>
+                <td>82.0</td>
+            </tr>
+                
+            <tr>
+                <td>15</td>
+                <td>XP_002815965</td>
+                <td>Pongo abelii</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>2.31e-16</td>
+                <td>82.0</td>
+            </tr>
+                
+            <tr>
+                <td>16</td>
+                <td>XP_054968955</td>
+                <td>Pan paniscus</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>2.33e-16</td>
+                <td>82.0</td>
+            </tr>
+                
+            <tr>
+                <td>17</td>
+                <td>XP_016810059</td>
+                <td>Pan troglodytes</td>
+                <td>95.1</td>
+                <td>100.0</td>
+                <td>2.44e-16</td>
+                <td>82.0</td>
+            </tr>
+                
+            <tr>
+                <td>18</td>
+                <td>XP_012501776</td>
+                <td>Propithecus coquereli</td>
+                <td>92.7</td>
+                <td>100.0</td>
+                <td>2.90e-16</td>
+                <td>80.5</td>
+            </tr>
+                
+            <tr>
+                <td>19</td>
+                <td>XP_011824552</td>
+                <td>Macaca mulatta</td>
+                <td>92.7</td>
+                <td>100.0</td>
+                <td>2.96e-16</td>
+                <td>80.9</td>
+            </tr>
+                
+            <tr>
+                <td>20</td>
+                <td>KAJ8777344</td>
+                <td>Eschrichtius robustus</td>
+                <td>92.7</td>
+                <td>100.0</td>
+                <td>3.64e-16</td>
+                <td>80.5</td>
+            </tr>
+                
+        </table>
+        
+        <div class="alert alert-info">
+            <strong>Note:</strong> Complete results are available in the accompanying FASTA, CSV, and JSON files.
+        </div>
+        
+    </div>
+</body>
+</html>
+        

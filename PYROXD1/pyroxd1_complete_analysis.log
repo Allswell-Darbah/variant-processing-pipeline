@@ -1,0 +1,8 @@
+2026-02-16 11:54:36,148 - INFO - ================================================================================
+2026-02-16 11:54:36,152 - INFO - PYROXD1 COMPLETE ANALYSIS - CLUSTAL OMEGA + EXACT FORMAT LANDSCAPES
+2026-02-16 11:54:36,154 - INFO - ================================================================================
+2026-02-16 11:54:36,155 - INFO - Gene: PYROXD1
+2026-02-16 11:54:36,155 - INFO - Output: /home/allswell/Downloads/COMPLETED_PIPELINE_02_11_2026/PYROXD1/MSA_Clustering
+2026-02-16 11:54:36,156 - INFO - GAP HANDLING: Preserved, treated as valid characters, NO statistics
+2026-02-16 11:54:36,156 - INFO - ================================================================================
+2026-02-16 11:54:36,486 - INFO - Available MSA tools: []
